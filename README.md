@@ -20,6 +20,7 @@
 <p align="center">
   <a href="https://buymeacoffee.com/mastof"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-apoie%20o%20projeto-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Apoie o projeto no Buy Me a Coffee"></a>
   <a href="#-apoie-o-projeto"><img src="https://img.shields.io/badge/Pix-doe%20qualquer%20valor-32BCAD?style=for-the-badge&logo=pix&logoColor=white" alt="Doe por Pix"></a>
+  <a href="https://x.com/Rakiidan"><img src="https://img.shields.io/badge/@Rakiidan-siga%20no%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Siga @Rakiidan no X"></a>
 </p>
 
 ## 💸 Grátis de verdade: o ShortsStudio não cobra nada
@@ -42,6 +43,8 @@ O ShortsStudio continua grátis para todo mundo, com ou sem doação: nada fica 
   ```
 
 Obrigado! Toda ajuda vira mais tempo para novos estilos, correções e recursos.
+
+**Novidades, dúvidas e sugestões:** me siga no X, [@Rakiidan](https://x.com/Rakiidan).
 
 ## Conheça o Claquinho 🎬
 
