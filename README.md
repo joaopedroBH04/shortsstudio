@@ -5,17 +5,41 @@
 <h1 align="center">ShortsStudio</h1>
 
 <p align="center">
-  <b>Do tema ao Short pronto, no seu computador.</b><br>
-  Roteiro, narração, cenas animadas por IA, legenda palavra por palavra e um editor de vídeo completo, tudo num app local que abre no navegador.
+  <b>Do tema ao Short pronto, no seu computador. De graça, sem cadastro e sem cobrança.</b><br>
+  Você dá a ideia (ou o seu roteiro) e o ShortsStudio escreve, narra, anima as cenas, põe a legenda palavra por palavra e monta tudo num editor de vídeo completo, pronto para exportar e postar no TikTok, YouTube Shorts e Instagram Reels.
 </p>
 
 <p align="center">
   <img src="docs/tutorial-claquinho.gif" width="270" alt="Começo do tutorial: o Claquinho se apresenta">
 </p>
 
+<p align="center">
+  <b>100% gratuito</b> · <b>código aberto</b> · <b>roda no seu computador</b> · <b>sem conta, sem anúncio, sem mensalidade</b>
+</p>
+
+## 💸 Grátis de verdade: o ShortsStudio não cobra nada
+
+- **Nada para pagar:** não tem plano, assinatura, crédito, versão "Pro", teste grátis que vence, nem limite de vídeos. Você baixa e usa tudo, para sempre.
+- **Sem conta e sem servidor nosso:** não existe login no ShortsStudio. O app roda no seu computador e abre no seu navegador. Seus projetos, vídeos e chaves ficam na sua máquina, e nada é enviado para nós (não há um "nós" para receber).
+- **Dá para fazer um Short inteiro sem gastar um centavo:** roteiro pelo Pollinations (grátis, sem conta), voz pelo Edge TTS, Kokoro ou Piper (grátis), cenas do Pexels e Pixabay (grátis), e o editor e a exportação são do próprio app.
+- **Se você já paga alguma IA, ele aproveita:** o Claude (pelo Claude Code) e o ChatGPT (pelo Codex CLI) entram pelo login da sua conta e usam o limite do plano que você já tem, sem cobrança a mais. O app mostra antes quanto tempo e quantos tokens cada estilo gasta, para você decidir.
+- **Chave de API é opcional:** só serve para quem quiser serviços que não têm caminho grátis (ElevenLabs, Higgsfield…). Nesse caso, quem cobra é o próprio serviço, direto na sua conta com ele. O ShortsStudio nunca cobra, nunca intermedia pagamento e nunca vê seu cartão.
+
 ## Conheça o Claquinho 🎬
 
-O **Claquinho** é o mascote do ShortsStudio: uma claquete que bate a tampa quando fala, pisca, comemora quando um vídeo fica pronto e fica tristinho quando você vai apagar alguma coisa. Ele aparece pelo app inteiro: na marca, nas esperas, nas listas vazias e no painel de processos.
+O **Claquinho** é o mascote do ShortsStudio: uma claquete de cinema com olhos grandes, sorriso e uma tampa vermelha que ele bate quando está animado. Ele não é só enfeite: é o jeito do app te dizer, sem texto, o que está acontecendo.
+
+Ele está vivo o tempo todo: respira, pisca, olha em volta e bate a claquete, cada um num ritmo próprio, para que vários Claquinhos na tela nunca pisquem juntos. E muda de humor conforme o que acontece:
+
+| Humor | Quando aparece | O que ele faz |
+|---|---|---|
+| 👋 **Parado** | Na marca, ao lado do nome do app, e nas listas vazias ("Nenhum projeto ainda") | Respira, pisca e olha para os lados, esperando você começar |
+| 🎬 **Trabalhando** | Enquanto algo carrega e no painel de processos (roteiro, narração, animação, exportação) | Bate a claquete sem parar, no ritmo, com os olhos baixos e concentrados |
+| 🎉 **Feliz** | Na tela inicial ("Bom dia! O que vamos criar hoje?") e quando um processo termina | Pula e abre bem a claquete para comemorar |
+| 😵 **Erro** | Quando um processo falha | Deixa a claquete cair e fica com os olhos meio fechados, para você ver de longe que algo deu errado |
+| 🌧️ **Triste** | Antes de apagar um projeto | Fica encolhido debaixo de uma nuvem de chuva e pergunta se é mesmo para apagar. O botão principal é "Não, deixa", e ele lembra que o projeto vai para a lixeira por 30 dias |
+
+Ele também narra o tutorial do app, falando com a boca e batendo a claquete no ritmo de cada palavra.
 
 ### Tutorial: o Claquinho ensina a usar o app
 
@@ -35,7 +59,7 @@ O próprio tutorial foi feito com o ShortsStudio: roteiro e narração saíram d
 | **Cenas** | Acervo gratuito (Pexels e Pixabay), imagens geradas, **animação por código** com o Claude Code (papercraft, bonecos 2D, mundo 3D, Three.js, Remotion, Blender, HyperFrames…), seus arquivos ou só fundo e legenda. Cada estilo mostra quanto tempo leva e quantos tokens gasta. |
 | **Editor** | Várias trilhas, arrastar, aparar, dividir, quadros-chave, transições, filtros, legenda palavra por palavra, painéis que você redimensiona arrastando e **área segura por plataforma** (TikTok, YouTube Shorts e Instagram Reels, com o esqueleto da interface de cada app por cima). |
 | **Versões** | Cada entrega e exportação vira uma versão. Assista, **compare duas lado a lado**, volte para qualquer uma e **deixe comentários marcados no tempo** (com rabisco por cima do quadro): o agente corrige só o que você apontou. Projeto apagado vai para a **lixeira** por 30 dias. |
-| **Recursos** | Biblioteca de prompts prontos e repertório, thumbnails, skills e efeitos sonoros. |
+| **Recursos** | Biblioteca de prompts prontos e repertório, thumbnails, skills e mais de 1.300 efeitos sonoros livres (CC0). Em Assets você cria o **mascote do seu canal**: envia fotos e a IA monta a ficha do personagem para ele aparecer igual em todos os vídeos. |
 | **Publicar** | Título, descrição e hashtags sugeridos e publicação pelo Postiz. |
 
 <p align="center">
@@ -43,9 +67,9 @@ O próprio tutorial foi feito com o ShortsStudio: roteiro e narração saíram d
   <img src="docs/tela-versoes.jpg" width="49%" alt="Tela Versões">
 </p>
 
-## Assinatura primeiro, chave de API só se precisar
+## Conexões: grátis primeiro
 
-O app usa as assinaturas que você já tem, pelo login da conta: **Claude** pelo Claude Code, **ChatGPT** pelo Codex CLI e **Google** pelo Antigravity CLI. Depois vêm os serviços gratuitos sem conta (Pollinations, Edge TTS), e só no fim os que pedem chave de API. As chaves ficam em `data/conexoes.json`, só no seu computador.
+Em **Conexões** o app mostra, para cada serviço, se ele é grátis, se usa uma assinatura que você já tem (Claude pelo Claude Code, ChatGPT pelo Codex CLI, Google pelo Antigravity CLI) ou se precisa de chave de API, e o que falta instalar. As chaves que você colar ficam em `data/conexoes.json`, só no seu computador, e essa pasta nunca vai para o Git.
 
 ## Como abrir
 
