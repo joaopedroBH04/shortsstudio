@@ -17,6 +17,11 @@
   <b>100% gratuito</b> · <b>código aberto</b> · <b>roda no seu computador</b> · <b>sem conta, sem anúncio, sem mensalidade</b>
 </p>
 
+<p align="center">
+  <a href="https://buymeacoffee.com/mastof"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-apoie%20o%20projeto-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Apoie o projeto no Buy Me a Coffee"></a>
+  <a href="#-apoie-o-projeto"><img src="https://img.shields.io/badge/Pix-doe%20qualquer%20valor-32BCAD?style=for-the-badge&logo=pix&logoColor=white" alt="Doe por Pix"></a>
+</p>
+
 ## 💸 Grátis de verdade: o ShortsStudio não cobra nada
 
 - **Nada para pagar:** não tem plano, assinatura, crédito, versão "Pro", teste grátis que vence, nem limite de vídeos. Você baixa e usa tudo, para sempre.
@@ -24,6 +29,19 @@
 - **Dá para fazer um Short inteiro sem gastar um centavo:** roteiro pelo Pollinations (grátis, sem conta), voz pelo Edge TTS, Kokoro ou Piper (grátis), cenas do Pexels e Pixabay (grátis), e o editor e a exportação são do próprio app.
 - **Se você já paga alguma IA, ele aproveita:** o Claude (pelo Claude Code) e o ChatGPT (pelo Codex CLI) entram pelo login da sua conta e usam o limite do plano que você já tem, sem cobrança a mais. O app mostra antes quanto tempo e quantos tokens cada estilo gasta, para você decidir.
 - **Chave de API é opcional:** só serve para quem quiser serviços que não têm caminho grátis (ElevenLabs, Higgsfield…). Nesse caso, quem cobra é o próprio serviço, direto na sua conta com ele. O ShortsStudio nunca cobra, nunca intermedia pagamento e nunca vê seu cartão.
+
+## ☕ Apoie o projeto
+
+O ShortsStudio continua grátis para todo mundo, com ou sem doação: nada fica bloqueado. Mas, se ele te ajudou a criar os seus vídeos e você quiser apoiar o desenvolvimento (e o Claquinho agradece batendo a claquete 🎬), dá para doar qualquer valor:
+
+- **Buy Me a Coffee:** https://buymeacoffee.com/mastof
+- **Pix (chave aleatória):**
+
+  ```
+  bfcafb30-b1ea-4cfd-bb37-780df49acad8
+  ```
+
+Obrigado! Toda ajuda vira mais tempo para novos estilos, correções e recursos.
 
 ## Conheça o Claquinho 🎬
 
