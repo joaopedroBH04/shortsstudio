@@ -1,0 +1,47 @@
+/* Biblioteca → Guia: seção "Guia Shorts com IA" (web/bibguia.js + web/guiaShorts.js). Só tokens do tema, então vale no claro e no escuro. */
+.gs { max-width: 860px; margin: 0 0 34px; }
+.gs-cab { margin: 6px 0 12px; }
+.gs-cab h2 { margin: 0; }
+.gs-cab .dica { font-size: 13.5px; margin: 4px 0 0; }
+.gs-cab a { color: var(--acento-texto, var(--acento)); }
+.gs-uso { max-width: 860px; margin-top: 8px; }
+
+.gs-indice { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.gs-indice .chip { text-decoration: none; color: var(--texto); }
+.gs-indice .chip:hover { border-color: var(--acento); }
+
+.gs-busca { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
+.gs-busca .ck-busca { flex: 1 1 260px; max-width: 420px; min-width: 0; }
+.gs-busca input { width: 100%; border-radius: var(--pilula); padding-left: 32px; }
+.gs-contagem { color: var(--muito-fraco); font-size: 12.5px; }
+.gs-vazio { margin: 0 0 14px; }
+
+.gs-caps { display: grid; gap: 10px; }
+.gs-cap { border: 1px solid var(--borda); background: var(--painel); border-radius: 16px; scroll-margin-top: 16px; }
+.gs-cap[open] { border-color: var(--borda-forte); }
+.gs-cap > summary { list-style: none; display: flex; align-items: center; gap: 12px; padding: 13px 16px; cursor: pointer; user-select: none; border-radius: 16px; }
+.gs-cap > summary::-webkit-details-marker { display: none; }
+.gs-cap > summary::after { content: "▾"; margin-left: auto; color: var(--muito-fraco); transition: transform .2s; }
+.gs-cap[open] > summary::after { transform: rotate(180deg); }
+.gs-cap > summary:hover { background: var(--recuo); }
+.gs-cap > summary:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+.gs-num { width: 30px; height: 30px; flex: none; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 13.5px; background: var(--acento-claro); color: var(--acento-texto, var(--acento)); }
+.gs-tit { font-weight: 650; font-size: 16px; min-width: 0; }
+.gs-qtd { color: var(--muito-fraco); font-size: 12px; white-space: nowrap; }
+
+.gs-corpo { padding: 0 18px 16px 58px; }
+.gs-frase { margin: 0 0 10px; color: var(--texto); line-height: 1.5; }
+.gs-topicos { margin: 0 0 12px; padding-left: 18px; display: grid; gap: 6px; }
+.gs-topicos li { color: var(--fraco); line-height: 1.5; overflow-wrap: anywhere; }
+.gs-topicos li::marker { color: var(--acento); }
+.gs-noapp { margin: 0 0 12px; font-size: 13px; color: var(--fraco); line-height: 1.6; padding: 8px 12px; border-radius: 10px; background: var(--acento-claro); }
+.gs-noapp b { color: var(--texto); font-weight: 650; }
+.gs-noapp a { color: var(--acento-texto, var(--acento)); }
+.gs-site { text-decoration: none; }
+
+@media (max-width: 600px) {
+  .gs-corpo { padding: 0 14px 14px; }
+  .gs-cap > summary { padding: 12px 14px; gap: 10px; }
+  .gs-qtd { display: none; }
+  .gs-cap { scroll-margin-top: 64px; } /* o botão do menu fica fixo no topo no celular */
+}

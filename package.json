@@ -1,0 +1,14 @@
+{
+  "name": "shorts-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "shortsstudio": "bin/shortsstudio.mjs"
+  },
+  "description": "Programa local para gerar e editar Shorts: roteiro, voz, cenas, editor de vídeo e exportação.",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "teste": "node server/teste-nucleo.mjs"
+  }
+}

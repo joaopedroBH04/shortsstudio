@@ -1,0 +1,202 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap");
+/* ShortsStudio — tema escuro (padrão). Ligado por <html data-tema="escuro"> (web/app.js).
+   Fundo quase preto, cartões grafite, texto claro e verde vivo como acento; um trecho dos títulos em serif itálica.
+   Redefine os tokens de style.css e corrige as cores fixas claras de style.css e de css/*.css. */
+
+:root[data-tema="escuro"] {
+  --fundo: #0A0B0C;
+  --lateral: #0E0F11;
+  --painel: #141517;
+  --painel2: #1B1D20;
+  --recuo: #101113;
+  --borda: #24262A;
+  --borda-forte: #34373C;
+  --texto: #F2F2F0;
+  --texto2: #9A9B9E;
+  --fraco: #9A9B9E;
+  --muito-fraco: #6F7175;
+  --primario: #58CC02;
+  --primario-hover: #6BDB14;
+  --sobre-primario: #0A0B0C;
+  --acento: #58CC02;
+  --acento-texto: #9BE15D;     /* verde claro para texto e o trecho em serif */
+  --acento-claro: #15220C;     /* fundo verde bem escuro (selos, faixas) */
+  --acento-borda: #2D4A14;
+  --perigo: #FF6B5E;
+  --perigo-claro: #2A1412;
+  --perigo-borda: #5A2420;
+  --aviso: #E4A93C;
+  --ambar-fundo: #221A09;
+  --ambar-borda: #4D3B12;
+  --ambar-texto: #EBC777;
+  --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 20px rgba(0,0,0,.28);
+  color-scheme: dark;
+}
+:root[data-tema="escuro"] body { background: var(--fundo); color: var(--texto); }
+:root[data-tema="escuro"] ::selection { background: rgba(88,204,2,.35); color: #fff; }
+:root[data-tema="escuro"] h1, :root[data-tema="escuro"] h2 { color: var(--texto); }
+:root[data-tema="escuro"] .pagina h1 em, :root[data-tema="escuro"] h1 em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; color: var(--acento-texto); }
+
+/* ---------------------------------------------------------------- base, campos */
+:root[data-tema="escuro"] input:focus, :root[data-tema="escuro"] select:focus, :root[data-tema="escuro"] textarea:focus { border-color: var(--acento); box-shadow: 0 0 0 3px rgba(88,204,2,.16); }
+:root[data-tema="escuro"] input[type=range] { accent-color: var(--acento); }
+:root[data-tema="escuro"] select option { background: var(--painel); color: var(--texto); }
+:root[data-tema="escuro"] ::placeholder { color: var(--muito-fraco); }
+:root[data-tema="escuro"] .vazio { background: rgba(255,255,255,.015); }
+:root[data-tema="escuro"] .chave { color: var(--texto); }
+:root[data-tema="escuro"] * { scrollbar-color: #2E3135 transparent; }
+
+/* ---------------------------------------------------------------- shell (só cores) */
+:root[data-tema="escuro"] .selo { color: var(--sobre-primario); }
+:root[data-tema="escuro"] .nova:hover { background: var(--primario-hover); }
+:root[data-tema="escuro"] .nav-item { color: #B8B9BC; }
+:root[data-tema="escuro"] .nav-item:hover { background: rgba(255,255,255,.05); color: var(--texto); }
+:root[data-tema="escuro"] .nav-item.on { background: var(--painel2); box-shadow: 0 0 0 1px var(--borda); }
+:root[data-tema="escuro"] .busca kbd { background: var(--painel2); }
+
+/* ---------------------------------------------------------------- botões, chips */
+:root[data-tema="escuro"] .botao:hover { background: var(--painel2); }
+:root[data-tema="escuro"] .botao.primario:hover { background: var(--primario-hover); border-color: var(--primario-hover); }
+:root[data-tema="escuro"] .botao.primario { box-shadow: 0 0 0 0 rgba(88,204,2,0); transition: background .15s, border-color .15s, box-shadow .2s; }
+:root[data-tema="escuro"] .botao.primario:hover { box-shadow: 0 6px 20px rgba(88,204,2,.22); }
+:root[data-tema="escuro"] .botao.fantasma:hover, :root[data-tema="escuro"] .icone:hover, :root[data-tema="escuro"] .mini:hover { background: rgba(255,255,255,.06); }
+:root[data-tema="escuro"] .icone.grande { color: var(--sobre-primario); }
+:root[data-tema="escuro"] .botao.perigo:hover { border-color: var(--perigo-borda); }
+:root[data-tema="escuro"] .chip { color: #C9CACC; }
+:root[data-tema="escuro"] .chip:hover { color: var(--texto); }
+:root[data-tema="escuro"] .chip.on { background: var(--acento); border-color: var(--acento); color: var(--sobre-primario); font-weight: 600; }
+:root[data-tema="escuro"] .chip.on select { color: var(--sobre-primario); }
+
+/* ---------------------------------------------------------------- avisos, modais, processos */
+:root[data-tema="escuro"] .aviso { box-shadow: 0 10px 30px rgba(0,0,0,.5); }
+:root[data-tema="escuro"] .modal { background: rgba(0,0,0,.62); }
+:root[data-tema="escuro"] .caixa { box-shadow: 0 24px 60px rgba(0,0,0,.6); }
+:root[data-tema="escuro"] .proc { box-shadow: 0 14px 40px rgba(0,0,0,.5); }
+:root[data-tema="escuro"] .proc.ok { border-color: var(--acento-borda); }
+:root[data-tema="escuro"] .proc.falhou { border-color: var(--perigo-borda); }
+:root[data-tema="escuro"] .proc-pct { color: var(--acento-texto); }
+
+/* ---------------------------------------------------------------- Criar, cartões de projeto */
+:root[data-tema="escuro"] .entrada { box-shadow: 0 2px 4px rgba(0,0,0,.3), 0 16px 40px rgba(0,0,0,.35); }
+:root[data-tema="escuro"] .entrada:focus-within { border-color: var(--acento-borda); box-shadow: 0 0 0 3px rgba(88,204,2,.10), 0 16px 40px rgba(0,0,0,.4); }
+:root[data-tema="escuro"] .modo-entrada { background: var(--painel); border: 1px solid var(--borda); }
+:root[data-tema="escuro"] .modo-entrada button.on { background: var(--painel2); }
+:root[data-tema="escuro"] .projeto .capa { background-color: #2A2421; }
+:root[data-tema="escuro"] .projeto:nth-child(4n+2) .capa { background-color: #1D2A27; }
+:root[data-tema="escuro"] .projeto:nth-child(4n+3) .capa { background-color: #25223A; }
+:root[data-tema="escuro"] .projeto:nth-child(4n+4) .capa { background-color: #2D2619; }
+:root[data-tema="escuro"] .projeto:hover .capa { box-shadow: 0 14px 32px rgba(0,0,0,.5); border-color: var(--borda-forte); }
+:root[data-tema="escuro"] .sem-capa { background: #1F2124; color: var(--texto); box-shadow: 0 4px 14px rgba(0,0,0,.4); }
+:root[data-tema="escuro"] .selo-formato, :root[data-tema="escuro"] .selo-duracao, :root[data-tema="escuro"] .selo-status { background: rgba(10,11,12,.78); color: var(--texto); backdrop-filter: blur(4px); }
+
+/* ---------------------------------------------------------------- assistente */
+:root[data-tema="escuro"] .etapas-nav button { color: #C9CACC; }
+:root[data-tema="escuro"] .etapas-nav button.on { background: var(--acento); border-color: var(--acento); color: var(--sobre-primario); }
+:root[data-tema="escuro"] .etapas-nav button.on.feita::after { color: var(--sobre-primario); }
+:root[data-tema="escuro"] .etapa h2 i { background: var(--acento); color: var(--sobre-primario); }
+:root[data-tema="escuro"] .log { color: #C9CACC; }
+:root[data-tema="escuro"] .modo.on { border-color: var(--acento); box-shadow: 0 0 0 1px var(--acento); }
+:root[data-tema="escuro"] .aviso-agente { border-color: var(--acento-borda); }
+
+/* ---------------------------------------------------------------- selos, conexões, abas */
+:root[data-tema="escuro"] .selo-gratis, :root[data-tema="escuro"] .selo-estado.ok { color: var(--acento-texto); border-color: var(--acento-borda); }
+:root[data-tema="escuro"] .selo-estado.ruim, :root[data-tema="escuro"] .req.falta { border-color: var(--perigo-borda); }
+:root[data-tema="escuro"] .req.ok .marca-req { color: var(--acento-texto); }
+:root[data-tema="escuro"] .abas-pagina button.on, :root[data-tema="escuro"] .abas button.on { border-bottom-color: var(--acento); }
+:root[data-tema="escuro"] .status-ok { color: var(--acento-texto); }
+:root[data-tema="escuro"] .subabas a { color: var(--fraco); }
+:root[data-tema="escuro"] .subabas a.on { color: var(--texto); }
+:root[data-tema="escuro"] .etq { color: #C9CACC; }
+:root[data-tema="escuro"] .etq.modelo { background: var(--painel2); color: var(--texto); border-color: var(--borda-forte); }
+:root[data-tema="escuro"] .etq.tag, :root[data-tema="escuro"] .etq.custo-baixo, :root[data-tema="escuro"] .etq.custo-muitobaixo, :root[data-tema="escuro"] .etq.custo-zero { border-color: var(--acento-borda); color: var(--acento-texto); }
+:root[data-tema="escuro"] .etq.custo-alto { border-color: var(--perigo-borda); }
+:root[data-tema="escuro"] .modo .etq-linha { color: var(--acento-texto); }
+:root[data-tema="escuro"] .modelo-canal:hover { border-color: var(--acento-borda); }
+
+/* ---------------------------------------------------------------- editor */
+:root[data-tema="escuro"] .palco canvas { box-shadow: 0 12px 34px rgba(0,0,0,.6); }
+:root[data-tema="escuro"] .midia:hover, :root[data-tema="escuro"] .elemento:hover, :root[data-tema="escuro"] .modelo-leg:hover,
+:root[data-tema="escuro"] .trans:hover, :root[data-tema="escuro"] .cartao-previa:hover { border-color: var(--acento); }
+:root[data-tema="escuro"] .midia .tirar { background: rgba(10,11,12,.85); color: var(--texto); }
+:root[data-tema="escuro"] .palavra.dest { background: #FFE58A; border-color: #E8C750; color: #171717; }
+:root[data-tema="escuro"] .faixa { border-bottom-color: var(--fundo); }
+:root[data-tema="escuro"] .faixa.som { background: #131A16; }
+:root[data-tema="escuro"] .clip { color: #141414; border-color: rgba(0,0,0,.35); }
+:root[data-tema="escuro"] .clip.sel { outline-color: var(--acento); }
+:root[data-tema="escuro"] .alca { background: rgba(0,0,0,.18); } :root[data-tema="escuro"] .alca:hover { background: rgba(0,0,0,.4); }
+:root[data-tema="escuro"] .abas.mini button.on { background: var(--acento); color: var(--sobre-primario); }
+:root[data-tema="escuro"] .cartao-previa span { color: #C9CACC; }
+:root[data-tema="escuro"] .nome-projeto { color: var(--texto); }
+
+/* ---------------------------------------------------------------- biblioteca (.ck-: Prompts, Skills, Sons) */
+:root[data-tema="escuro"] .ck-cartaz { background: linear-gradient(135deg, #141517 0%, #111214 100%); }
+:root[data-tema="escuro"] .ck-cartaz::before { background: radial-gradient(900px 380px at 0% 0%, rgba(88,204,2,.13), transparent 60%); opacity: 1; }
+:root[data-tema="escuro"] .ck-kicker b { color: var(--acento-texto); }
+:root[data-tema="escuro"] .ck-traco.on { background: var(--acento); }
+:root[data-tema="escuro"] .ck-capa, :root[data-tema="escuro"] .ck-som .ck-capa-som { box-shadow: 0 0 0 1px rgba(255,255,255,.06), 0 6px 18px rgba(0,0,0,.4); }
+:root[data-tema="escuro"] .ck-cartao:hover .ck-capa, :root[data-tema="escuro"] .ck-som:hover .ck-capa-som { box-shadow: 0 0 0 1px rgba(155,225,93,.35), 0 16px 36px rgba(0,0,0,.55); }
+:root[data-tema="escuro"] .ck-som.tocando .ck-capa-som { box-shadow: 0 0 0 3px var(--acento), 0 16px 36px rgba(0,0,0,.55); }
+:root[data-tema="escuro"] .ck-selo { background: rgba(10,11,12,.62); color: #F2F2F0; backdrop-filter: blur(4px); }
+:root[data-tema="escuro"] .ck-selo.ambar { background: #FFD873; color: #3F2E00; }
+:root[data-tema="escuro"] .ck-play { background: var(--acento); color: var(--sobre-primario); }
+:root[data-tema="escuro"] .ck-estrela.on { color: #F5C14B; border-color: var(--ambar-borda); background: var(--ambar-fundo); }
+:root[data-tema="escuro"] .ck-credito, :root[data-tema="escuro"] .ck-aviso-cc { background: var(--ambar-fundo); border-color: var(--ambar-borda); color: var(--ambar-texto); }
+:root[data-tema="escuro"] .ck-credito b { color: #F7D88F; }
+:root[data-tema="escuro"] .ck-lista-proj button:hover, :root[data-tema="escuro"] a.ck-tag:hover { border-color: var(--acento); color: var(--texto); }
+:root[data-tema="escuro"] .ck-tag.acento { color: var(--acento-texto); }
+:root[data-tema="escuro"] .ck-pilula { background: var(--painel); border-color: var(--borda); color: #B8B9BC; }
+
+/* ---------------------------------------------------------------- Thumbnails (.th-) */
+:root[data-tema="escuro"] .th-g-curiosidade { --th-cor: #E9AE3A; } :root[data-tema="escuro"] .th-g-emocao { --th-cor: #F06B9C; }
+:root[data-tema="escuro"] .th-g-contraste { --th-cor: #6E9BE6; } :root[data-tema="escuro"] .th-g-tensao { --th-cor: #FF6B5E; }
+:root[data-tema="escuro"] .th-g-surpresa { --th-cor: #A781EC; } :root[data-tema="escuro"] .th-g-promessa { --th-cor: #58CC02; }
+:root[data-tema="escuro"] .chip.on[class*="th-g-"] { color: #0A0B0C; }
+:root[data-tema="escuro"] .chip.on[class*="th-g-"] .th-ponto { background: #0A0B0C; }
+:root[data-tema="escuro"] .th-cartao { transition: transform .15s, border-color .15s, box-shadow .15s; }
+:root[data-tema="escuro"] .th-cartao:hover, :root[data-tema="escuro"] .th-cartao:focus-visible { border-color: var(--borda-forte); box-shadow: 0 14px 32px rgba(0,0,0,.5); }
+:root[data-tema="escuro"] .th-estrela { background: rgba(10,11,12,.8); }
+:root[data-tema="escuro"] .th-estrela.on { color: #F5C14B; border-color: var(--ambar-borda); background: var(--ambar-fundo); }
+:root[data-tema="escuro"] .th-tag { color: #C9CACC; }
+:root[data-tema="escuro"] .th-bloco-ia { border-color: var(--acento-borda); }
+
+/* ---------------------------------------------------------------- Cenas (.cn-) */
+:root[data-tema="escuro"] .cn-abas a { color: var(--fraco); }
+:root[data-tema="escuro"] .cn-abas a.on { color: var(--texto); border-bottom-color: var(--acento); }
+:root[data-tema="escuro"] .cn-cartao { background: var(--painel); border-color: var(--borda); }
+:root[data-tema="escuro"] .cn-cartao:hover { border-color: var(--borda-forte); box-shadow: 0 14px 32px rgba(0,0,0,.5); }
+:root[data-tema="escuro"] .cn-cartao:focus-visible { outline-color: var(--acento); }
+:root[data-tema="escuro"] .cn-img, :root[data-tema="escuro"] .cn-det-img { background: var(--recuo); }
+:root[data-tema="escuro"] .cn-sem, :root[data-tema="escuro"] .cn-grupo { color: var(--muito-fraco); }
+:root[data-tema="escuro"] .cn-mini, :root[data-tema="escuro"] .cn-det p { color: var(--fraco); }
+:root[data-tema="escuro"] .cn-tags span { background: var(--acento-claro); color: var(--acento-texto); }
+:root[data-tema="escuro"] .cn-etq { background: var(--painel2); border-color: var(--borda); color: #C9CACC; }
+:root[data-tema="escuro"] .cn-etq.escuro { background: var(--texto); color: #0A0B0C; }
+:root[data-tema="escuro"] .cn-etq.custo-alto { background: var(--perigo-claro); color: var(--perigo); border-color: var(--perigo-borda); }
+:root[data-tema="escuro"] .cn-etq.custo-baixo, :root[data-tema="escuro"] .cn-etq.custo-muitobaixo, :root[data-tema="escuro"] .cn-etq.custo-zero { background: var(--acento-claro); color: var(--acento-texto); border-color: var(--acento-borda); }
+:root[data-tema="escuro"] .cn-prompt { background: var(--painel2); color: #D6D7D9; }
+
+/* ---------------------------------------------------------------- Assets (.as-), Pesquisa (.pq-), Campanhas (.cp-) */
+:root[data-tema="escuro"] .as-alerta { background: var(--ambar-fundo); border-color: var(--ambar-borda); color: var(--ambar-texto); }
+:root[data-tema="escuro"] .as-origem-gerado { color: #B9A8F5; border-color: #3A3168; background: #1B1730; }
+:root[data-tema="escuro"] .as-origem-enviado { color: var(--acento-texto); border-color: var(--acento-borda); }
+:root[data-tema="escuro"] .as-origem-acervo { color: #E9B676; border-color: #4D3A1E; background: #231A0E; }
+:root[data-tema="escuro"] .as-frase { color: #C9CACC; }
+:root[data-tema="escuro"] .as-ia-faixa { background: #1B1730; border-color: #3A3168; color: #CFC4FA; }
+:root[data-tema="escuro"] input.as-ia, :root[data-tema="escuro"] textarea.as-ia { border-color: #5C4FA8; background: #15131F; }
+:root[data-tema="escuro"] .pq-ressalva { color: #B8B9BC; }
+:root[data-tema="escuro"] .cp-e-roteiro { --cp-cor: #8C8E92; --cp-fundo: #1F2124; --cp-tinta: #C9CACC; }
+:root[data-tema="escuro"] .cp-e-producao { --cp-fundo: #2A200C; }
+:root[data-tema="escuro"] .cp-e-revisao { --cp-cor: #B8B9BC; --cp-fundo: #26282C; --cp-tinta: var(--texto); }
+:root[data-tema="escuro"] .cp-e-publicado { --cp-tinta: #0A0B0C; }
+:root[data-tema="escuro"] .cp-legenda { color: #C9CACC; }
+:root[data-tema="escuro"] .cp-hoje .cp-dia-cab b { background: var(--acento); color: var(--sobre-primario); }
+:root[data-tema="escuro"] .cp-borda-roteiro { --cp-cor: #8C8E92; } :root[data-tema="escuro"] .cp-borda-revisao { --cp-cor: #B8B9BC; }
+:root[data-tema="escuro"] .cp-etapa.cp-feita { border-color: var(--acento-borda); }
+
+/* ---------------------------------------------------------------- cartões: leve elevação no hover */
+:root[data-tema="escuro"] .cartao, :root[data-tema="escuro"] .conexao, :root[data-tema="escuro"] .met-cartao { border-radius: 14px; }
+:root[data-tema="escuro"] .linha-item:hover { border-color: var(--borda-forte); }
+
+/* ilustrações e clipes claros: um pouco mais baixos para não gritar no fundo escuro */
+:root[data-tema="escuro"] .clip { filter: brightness(.8) saturate(1.15); }
+:root[data-tema="escuro"] .th-esquema svg { filter: brightness(.86); }

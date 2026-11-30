@@ -1,0 +1,93 @@
+/* Motion Design: "Monte uma propaganda" (web/motion.js). Cores pelos tokens do tema. */
+.pagina.mo { max-width: 1360px; }
+.mo .cab-pagina { align-items: center; }
+.mo .cab-pagina .claquetinha { flex: none; }
+.mo-outras { width: auto; max-width: 220px; }
+.mo-colunas { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 22px; align-items: start; }
+.mo-esq, .mo-dir, .mo-bloco { min-width: 0; }
+.mo-dir { position: sticky; top: 16px; display: grid; gap: 14px; }
+.mo-bloco + .mo-bloco { margin-top: 16px; }
+.mo-passo { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+.mo-passo > b { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--primario); color: var(--sobre-primario); font-size: 15px; flex: none; }
+.mo-passo h2 { margin: 0; font-size: 18px; }
+.mo-grade { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; }
+.mo-campo { display: grid; gap: 6px; margin: 8px 0; min-width: 0; }
+.mo-campo > span { font-size: 12.5px; color: var(--texto2); font-weight: 600; }
+.mo-campo > small { color: var(--muito-fraco); font-size: 12px; }
+.mo-campo input, .mo-campo select, .mo-campo textarea { width: 100%; min-width: 0; }
+.mo-campo textarea { resize: vertical; }
+.mo-campo.pequeno { margin: 6px 0; }
+.mo-campo.pequeno > span { font-size: 11.5px; }
+.mo-linha { display: flex; gap: 8px; align-items: center; }
+.mo-linha input { flex: 1; }
+.mo-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.mo-chips .chip { padding: 7px 13px; font-size: 13px; }
+.mo-cores { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.mo-cores input[type=color] { width: 44px; height: 36px; padding: 2px; border-radius: 10px; border: 1px solid var(--borda); background: var(--painel2); cursor: pointer; }
+.mo-mais { margin: 6px 0 4px; }
+.mo-mais summary { cursor: pointer; color: var(--texto2); font-size: 13px; padding: 4px 0; }
+.mo-arquivos { display: flex; gap: 10px; flex-wrap: wrap; }
+.mo-arq { position: relative; width: 92px; display: grid; gap: 4px; }
+.mo-arq img { width: 92px; height: 92px; object-fit: contain; border-radius: 12px; background: var(--recuo); border: 1px solid var(--borda); }
+.mo-arq small { font-size: 11px; color: var(--texto2); text-align: center; }
+.mo-arq .mini { position: absolute; top: 4px; right: 4px; }
+.mo-add { width: 92px; height: 92px; border-radius: 12px; border: 1.5px dashed var(--borda-forte); background: transparent; color: var(--texto2); cursor: pointer; font-size: 12.5px; padding: 6px; }
+.mo-add:hover { border-color: var(--acento); color: var(--acento-texto); }
+.mo-check { display: flex; gap: 10px; align-items: center; margin-top: 10px; cursor: pointer; font-size: 13.5px; }
+.mo-ia { display: flex; gap: 10px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 12px; }
+.mo-ia .seletor { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.mo-ia .seletor select { width: auto; max-width: 260px; }
+.mo-ia .seletor .dica { flex-basis: 100%; }
+.mo-conta { color: var(--texto2); font-size: 12.5px; }
+.mo-conta.longo { color: var(--aviso); }
+.mo-cenas { display: grid; gap: 12px; }
+.mo-cena { border: 1px solid var(--borda); border-radius: 14px; padding: 12px 14px; background: var(--recuo); min-width: 0; }
+.mo-cenas > *, .mo-campo > *, .mo-dados > * { min-width: 0; }
+.mo-cena-topo { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.mo-cena-topo select { min-width: 0; flex: 1 1 160px; }
+.mo-cena-topo select { width: auto; max-width: 60%; }
+.mo-num { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; background: var(--painel2); border: 1px solid var(--borda); font-size: 13px; flex: none; }
+.mo-n { justify-self: end; }
+.mo-dados { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
+.mo-alerta { color: var(--ambar-texto); font-size: 12px; display: block; margin-top: 4px; }
+.mo-refazer { margin-top: 8px; }
+.mo-mais-cena { justify-self: start; }
+.mo-gerar { font-size: 15px; padding: 11px 22px; }
+.mo-progresso { margin-top: 10px; }
+.mo-barra { height: 8px; border-radius: 99px; background: var(--painel2); overflow: hidden; }
+.mo-barra i { display: block; height: 100%; width: 0; background: var(--primario); border-radius: 99px; transition: width .4s; }
+.mo-etapa { display: block; margin-top: 6px; color: var(--texto2); }
+.mo-previa { background: var(--painel); border: 1px solid var(--borda); border-radius: var(--raio, 16px); padding: 12px; }
+.mo-previa-cab { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.mo-previa-cab small { color: var(--muito-fraco); }
+.mo-tempo { font-variant-numeric: tabular-nums; }
+.mo-moldura { position: relative; width: 100%; overflow: hidden; border-radius: 14px; background: #000; min-height: 120px; max-height: 70vh; }
+.mo-moldura.sem::after { content: 'A prévia aparece quando houver roteiro'; position: absolute; inset: 0; display: grid; place-items: center; color: #8a8d93; font-size: 13px; text-align: center; padding: 20px; }
+.mo-palco { position: absolute; left: 0; top: 0; border: 0; transform-origin: 0 0; pointer-events: none; }
+.mo-trilha { display: flex; gap: 3px; margin-top: 8px; }
+.mo-trilha button { min-width: 0; height: 24px; border: 1px solid var(--borda); background: var(--painel2); color: var(--texto2); border-radius: 6px; font-size: 11px; cursor: pointer; padding: 0; }
+.mo-trilha button.on { background: var(--primario); color: var(--sobre-primario); border-color: var(--primario); }
+.mo-resultado:empty { display: none; }
+.mo-resultado { background: var(--painel); border: 1px solid var(--borda); border-radius: var(--raio, 16px); padding: 12px; display: grid; gap: 8px; }
+.mo-video { width: 100%; max-height: 70vh; border-radius: 12px; background: #000; }
+.mo-info { display: flex; gap: 12px; flex-wrap: wrap; font-size: 12.5px; color: var(--texto2); }
+.mo-info b { color: var(--texto); }
+.mo-conf summary { cursor: pointer; font-size: 13px; color: var(--texto2); }
+.mo-conf-grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
+.mo-conf-grade figure { margin: 0; }
+.mo-conf-grade img { width: 100%; border-radius: 8px; display: block; }
+.mo-conf-grade figcaption { font-size: 10.5px; color: var(--muito-fraco); margin-top: 2px; }
+.mo-confirma { max-width: 360px; }
+@media (max-width: 1100px) {
+  .mo-colunas { grid-template-columns: 1fr; }
+  .mo-dir { position: static; order: -1; max-width: 420px; width: 100%; margin: 0 auto; }
+}
+@media (max-width: 640px) {
+  .pagina.mo { padding: 18px 14px 48px; }
+  .mo .cab-pagina .claquetinha { display: none; }
+  .mo .cab-pagina h1 { margin-top: 34px; }
+  .mo-bloco { padding: 14px 14px; }
+  .mo-grade, .mo-dados { grid-template-columns: 1fr; }
+  .mo-cena-topo select { max-width: 52%; }
+  .mo-dir { order: 0; }
+}

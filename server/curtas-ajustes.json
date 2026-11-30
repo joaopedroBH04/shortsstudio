@@ -1,0 +1,3339 @@
+{
+ "_sobre": "Ajustes NOSSOS para cada curta da biblioteca de referência (os prompts de terceiros ficam como vieram). Lido por server/clacky.mjs. historiaLinhas: faixas 1-based inclusivas de prompt.txt que são a história da referência e saem do pedido ao agente.",
+ "biblico-davi-golias": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] que abre no clímax congelado, volta para contar como chegou ali e fecha com pergunta ao espectador",
+  "duracao": "45s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-jonas": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] que abre no momento crítico, conta os fatos em sequência e fecha com uma lição curta",
+  "duracao": "50s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-daniel-cova": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] com gancho no perigo, narra a armadilha e a reviravolta e fecha com pergunta ao espectador",
+  "duracao": "45s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-moises-mar": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] que abre já dentro do acontecimento central, recua até o impasse e fecha com uma lição curta",
+  "duracao": "50s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui.",
+   "Pede simulação de fluido; em three.js vira malha animada."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-noe": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] com gancho num detalhe em câmera lenta, narra a escolha desacreditada de [personagem] e fecha com pergunta ao espectador",
+  "duracao": "50s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-sansao": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] que abre no instante final, volta pela queda de [personagem] e fecha com mensagem de redenção",
+  "duracao": "45s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-ester": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] com gancho num risco imediato, narra a decisão corajosa de [personagem] e fecha com reflexão sobre propósito",
+  "duracao": "45s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-jose-egito": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato da virada de vida de [personagem], do ponto mais baixo ao mais alto, fechando com uma lição",
+  "duracao": "55s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-filho-prodigo": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] contado a partir do gesto final, volta pela trajetória até ali e fecha com mensagem de retorno",
+  "duracao": "45s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-bom-samaritano": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] com gancho num contraste, repete um padrão de propósito e fecha com pergunta ao espectador",
+  "duracao": "45s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-pedro-agua": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] com gancho no instante antes da virada, narra o conflito interno e fecha com pergunta ao espectador",
+  "duracao": "45s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-lazaro": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] com gancho no momento mais sombrio, narra a espera e a reviravolta e fecha com mensagem de esperança",
+  "duracao": "45s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-zaqueu": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] com gancho numa cena inusitada, narra o encontro que muda [personagem] e fecha com lição curta",
+  "duracao": "40s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-elias-carmelo": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] que abre no clímax, volta pelo desafio entre dois lados e termina na reação de quem assistiu",
+  "duracao": "50s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "biblico-gideao": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "blender",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional, voz)",
+   "Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Relato de [história] com gancho numa ordem paradoxal, narra a desvantagem e a vitória e fecha com lição curta",
+  "duracao": "50s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender (Cycles); aqui usamos three.js cinematográfico como base.",
+   "Narração já vem escrita no prompt; a voz sugerida é paga, mas o Kokoro local substitui."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "editorial-recorte-em-comum": {
+  "estiloBase": "remotion",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "rembg",
+   "mediapipe",
+   "numpy",
+   "pillow"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "python",
+   "remotionBase",
+   "whisper",
+   "acervo",
+   "pypkg:rembg",
+   "pypkg:mediapipe",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs ou Fish Audio (opcional, voz)"
+  ],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Pergunta o que duas figuras sem relação aparente têm em comum e revela a ligação em 9 cenas com dados e prova",
+  "duracao": "20-26s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Precisa de fotos reais de domínio público ou CC e de fatos com fonte: o agente vai buscar na web.",
+   "Prompt pergunta 4 coisas antes de começar: cole em conversa no Claude Code.",
+   "Os efeitos sonoros que a referência cita estão na biblioteca de Sons do ShortsStudio (mesmos arquivos CC0); entram depois no editor."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "terror-plano-sequencia-flannan": {
+  "estiloBase": "tresRealista",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "kokoro-onnx",
+   "faster-whisper",
+   "numpy",
+   "imageio-ffmpeg"
+  ],
+  "pacotesNpm": [
+   "remotion",
+   "@remotion/three",
+   "three",
+   "@react-three/fiber",
+   "postprocessing",
+   "n8ao"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "python",
+   "remotionBase",
+   "kokoro",
+   "whisper",
+   "pypkg:numpy",
+   "pypkg:faster_whisper"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Caso real sem solução percorrido num falso plano-sequência, cômodo a cômodo, com um único susto e um detalhe final que muda tudo",
+  "duracao": "60-75s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Apesar da ficha citar Blender, o prompt usa Remotion com three.js, que é a nossa base.",
+   "Pesquisa o caso real na web e exige fontes; o prompt pergunta antes de começar.",
+   "Passa de 60 s; para Short, encurte."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ]
+  ]
+ },
+ "fato-real-3d-aviao": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "kokoro-onnx",
+   "faster-whisper",
+   "numpy",
+   "pillow",
+   "imageio-ffmpeg"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "python",
+   "blender",
+   "mpfb",
+   "kokoro",
+   "whisper",
+   "pypkg:numpy",
+   "pypkg:PIL",
+   "pypkg:faster_whisper"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Fato real absurdo aberto pelo próprio ato, seguido de cadeia de causa e efeito, contexto tardio, reviravolta e consequência final",
+  "duracao": "38-50s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender com MPFB para corpos humanos; aqui usamos three.js realista como base.",
+   "Roteiro pensado em inglês; adapte a narração para português.",
+   "Pesquisa o fato na web com fontes; o prompt pergunta antes de começar."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ]
+  ]
+ },
+ "motion-lancamento-rajada": {
+  "estiloBase": "remotion",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "librosa"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "remotionBase",
+   "pypkg:librosa",
+   "opc:externo:Pixabay Music"
+  ],
+  "pagoOuExterno": [
+   "Pixabay Music / Mixkit (grátis, download)"
+  ],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Vinheta de lançamento sem fala: rajada de cortes com contador, frase-promessa, demonstração da interface e fecho com chamada para ação",
+  "duracao": "18-20s",
+  "avisos": [
+   "Sem narração, mas monta trilha e efeitos presos na batida; aqui a saída é muda e o áudio entra depois.",
+   "Precisa dos vídeos, prints e números reais do seu produto.",
+   "Baixa trilha e efeitos de bancos grátis na web.",
+   "Prompt pergunta 4 coisas antes de começar: cole em conversa no Claude Code."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "pelicano-livro-ilustrado-canvas": {
+  "estiloBase": "canvas",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright"
+  ],
+  "pagoOuExterno": [
+   "Pixabay / Mixkit (grátis, efeitos e trilha)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Curta mudo em 4 atos: apresentação de [personagem], o desafio, a queda e a chegada final com [desfecho]",
+  "duracao": "50-60s",
+  "avisos": [
+   "Formato horizontal 1920x1080; para Short, troque para vertical 1080x1920.",
+   "Pede trilha de piano e efeitos de banco grátis; aqui a saída é muda e o áudio entra depois.",
+   "Prompt pergunta antes de começar: cole em conversa no Claude Code."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    12
+   ],
+   [
+    19,
+    22
+   ],
+   [
+    28,
+    28
+   ]
+  ]
+ },
+ "minecraft-historia-voxel": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "python",
+   "blender",
+   "whisper"
+  ],
+  "pagoOuExterno": [
+   "Pixabay / Mixkit (grátis, efeitos e trilha)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Fábula em primeira pessoa sobre [regra absurda do mundo], em 7 batidas que terminam numa virada esperta contra [vilão]",
+  "duracao": "60-70s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois pelo app.",
+   "Pede Blender; aqui usamos three.js em blocos como base.",
+   "Pede vozes diferentes para narrador e personagens.",
+   "Não use nomes nem personagens oficiais do Minecraft; passa de 60 s, então encurte para Short."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    12
+   ],
+   [
+    19,
+    26
+   ],
+   [
+    33,
+    33
+   ]
+  ]
+ },
+ "livro-popup-oceano": {
+  "estiloBase": "papercraft",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three",
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "narracao"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Curiosidade em degraus: cada página do livro revela um nível com cartão de número real e fecha numa pergunta ao espectador.",
+  "duracao": "25-35s",
+  "avisos": [
+   "Gera narração, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Os números de profundidade precisam ser conferidos na web antes de desenhar.",
+   "Prompt em etapas: faz 3 perguntas e espera aprovação dos cartões antes de produzir."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    11
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    21,
+    21
+   ]
+  ]
+ },
+ "shader-pedalada-mundo-pintado": {
+  "estiloBase": "tresToon",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Passeio de câmera sem história em quatro planos que emenda no início para virar loop, com uma frase curta no fim.",
+  "duracao": "20-30s",
+  "avisos": [
+   "É um único shader GLSL em WebGL, não three.js; o estilo mais próximo aqui é o cel-shaded.",
+   "Pede 60 fps e exportação com crf baixo para o céu não fazer faixas.",
+   "Música e sons ambientes entram no vídeo; aqui a saída é muda e o áudio entra depois."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    11
+   ],
+   [
+    13,
+    13
+   ]
+  ]
+ },
+ "pov-primeira-pessoa-cartoon": {
+  "estiloBase": "tresToon",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three",
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "narracao"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "POV em primeira pessoa sobre [seu tema], parte 1 de série, que congela no pico e pede ao público escolher entre duas opções.",
+  "duracao": "40-50s",
+  "avisos": [
+   "A história anda por falas gritadas com vozes diferentes e legendas; aqui a saída é muda e as vozes e legendas entram depois.",
+   "Formato de série: termina sem resolver, pedindo a parte 2 nos comentários.",
+   "Prompt em etapas: faz 3 perguntas e mostra a lista de planos antes de animar."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    13
+   ],
+   [
+    18,
+    22
+   ]
+  ]
+ },
+ "miniatura-blender-entrega": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "blender",
+   "python"
+  ],
+  "pagoOuExterno": [
+   "RunPod ou Vast (GPU alugada, opcional)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Jornada em cinco atos de [personagem A] cumprindo uma missão pequena, com fecho emocionante.",
+  "duracao": "90-130s",
+  "avisos": [
+   "Pede Blender com Cycles e texturas CC0 baixadas do Poly Haven/ambientCG; aqui usamos three.js como base.",
+   "Formato longo de cerca de 2 minutos; para Short, encurte os atos.",
+   "Render pesado: teste em baixa resolução antes.",
+   "Trilha e efeitos entram no vídeo; aqui a saída é muda e o áudio entra depois."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    13
+   ],
+   [
+    18,
+    22
+   ],
+   [
+    29,
+    29
+   ]
+  ]
+ },
+ "cachorro-tempo-pra-falar": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "blender",
+   "python",
+   "narracao",
+   "whisper"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "E se [personagem A] pudesse falar por 60 segundos: cronômetro descendo, começa em piadas e vira emoção, cortado no zero.",
+  "duracao": "60-70s",
+  "avisos": [
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "O cronômetro depende do tempo da fala: gere a narração antes de animar.",
+   "Pede Blender (ou three.js); aqui usamos three.js como base."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    13
+   ],
+   [
+    18,
+    21
+   ],
+   [
+    43,
+    44
+   ]
+  ]
+ },
+ "cidade-isometrica-codigo": {
+  "estiloBase": "canvas",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "[Seu lugar] em miniatura que se monta sozinho e depois é visitado ponto por ponto, fechando na vista inteira.",
+  "duracao": "40-55s",
+  "avisos": [
+   "Os pontos turísticos precisam ser reconhecíveis pela forma; o agente pode consultar referências na web.",
+   "Música, sons de cidade e narração opcional entram no vídeo; aqui a saída é muda e o áudio entra depois."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    11
+   ]
+  ]
+ },
+ "clipe-musical-3d-fofo": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "librosa"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "blender",
+   "python",
+   "pypkg:librosa"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Clipe musical sem fala, com uma cena por frase da música, que termina no mesmo lugar onde começou.",
+  "duracao": "60-80s",
+  "avisos": [
+   "Precisa de uma música com direito de uso, fornecida por você: os cortes são presos aos acentos dela.",
+   "A música faz parte do vídeo; aqui a saída é muda e a trilha entra depois, no mesmo tempo usado para animar.",
+   "Pede Blender com EEVEE; aqui usamos three.js como base."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    13
+   ],
+   [
+    18,
+    21
+   ],
+   [
+    26,
+    26
+   ]
+  ]
+ },
+ "produto-explodido-hud": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "blender",
+   "python",
+   "remotionBase"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "[Objeto] que se desmonta em vista explodida, passa por um teste com pico de tensão e se remonta limpo.",
+  "duracao": "10-15s",
+  "avisos": [
+   "Pede Blender para o produto e Remotion/HTML para o HUD; aqui usamos three.js como base.",
+   "Pode usar um modelo 3D CC0 baixado da web em vez de modelar o produto.",
+   "Efeitos sonoros entram no vídeo; aqui a saída é muda e o áudio entra depois."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    13
+   ]
+  ]
+ },
+ "adesivo-2d-historia-bizarra": {
+  "estiloBase": "mundo3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three",
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "narracao",
+   "whisper",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs ou Fish Audio (opcional)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "História em oito batidas: alguém faz algo ridículo todo dia, todos debocham e um truque de física simples vira o jogo no final.",
+  "duracao": "55-65s",
+  "avisos": [
+   "Gera narração, legenda e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Pode pedir casos reais: o agente sugere histórias e as confere na web.",
+   "Prompt em etapas: faz 3 perguntas e mostra o roteiro em tabela antes de gerar áudio ou código."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    39,
+    40
+   ],
+   [
+    41,
+    41
+   ],
+   [
+    44,
+    44
+   ],
+   [
+    55,
+    55
+   ]
+  ]
+ },
+ "ps2-lowpoly-azarao": {
+  "estiloBase": "tresLowpoly",
+  "motor": "video-ia",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "geradorImagem",
+   "opc:externo:GPT Image",
+   "opc:externo:Hailuo",
+   "opc:externo:Seedance",
+   "opc:externo:CapCut"
+  ],
+  "pagoOuExterno": [
+   "GPT Image",
+   "MiniMax Hailuo",
+   "Seedance",
+   "CapCut"
+  ],
+  "viavelLocal": "nao",
+  "formatoRoteiro": "[Personagem A], julgado por todos, responde com poucas palavras, a sala trava em silêncio e a virada prova que ele estava certo, fechando em [seu produto].",
+  "duracao": "20-30s",
+  "avisos": [
+   "Depende de gerador de imagem por IA e de gerador de vídeo pago para animar cada quadro.",
+   "Pede uma música específica de terceiros; troque por faixa livre.",
+   "Para rodar aqui, use o estilo low poly em three.js como substituto em código.",
+   "Falas e legenda do POV entram no vídeo; aqui a saída é muda e a narração entra depois."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    10,
+    10
+   ]
+  ]
+ },
+ "anuncio-papel-metabolismo": {
+  "estiloBase": "papercraft",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three",
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "narracao",
+   "whisper",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Anúncio que parte de uma dor do dia a dia, derruba um mito com um estudo real, mostra o mecanismo por metáforas e termina no produto.",
+  "duracao": "50-60s",
+  "avisos": [
+   "Precisa buscar estudos médicos reais na web antes do roteiro; sem fonte, sem número.",
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Formato de anúncio: pede os dados do seu produto."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    12
+   ]
+  ]
+ },
+ "stickman-preso-liberdade": {
+  "estiloBase": "palitoCartoon",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "pillow",
+   "opencv-python",
+   "moviepy"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "narracao",
+   "pypkg:PIL",
+   "pypkg:cv2",
+   "pypkg:moviepy"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Esquete cômica curta com [seus personagens] que termina numa reviravolta engraçada que convida a rever.",
+  "duracao": "60s",
+  "avisos": [
+   "Gera vozes dos personagens, efeitos e legenda dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Feito todo em Python (Pillow, OpenCV, MoviePy)."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    8,
+    8
+   ],
+   [
+    13,
+    14
+   ],
+   [
+    16,
+    16
+   ]
+  ]
+ },
+ "tobi-desenho-tv-codigo": {
+  "estiloBase": "canvas",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "narracao",
+   "whisper",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs ou Fish Audio (opcional)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Curta em cinco atos (gancho, mundo, problema, virada, fecho) que volta à imagem inicial com novo sentido e uma pergunta.",
+  "duracao": "25-40s",
+  "avisos": [
+   "Gera narração e legenda palavra por palavra dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Prompt em etapas: mostra roteiro, som, cena e stills um de cada vez antes do render."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "zackd-fato-real-3d": {
+  "estiloBase": "zach3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "kokoro-onnx",
+   "faster-whisper",
+   "imageio-ffmpeg",
+   "numpy",
+   "pillow"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "blender",
+   "mpfb",
+   "python",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "pypkg:kokoro_onnx",
+   "pypkg:faster_whisper",
+   "pypkg:numpy",
+   "pypkg:PIL"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Fato real bizarro que abre no ato físico estranho, segue em cadeia de causa e efeito, dá o contexto tarde e fecha na consequência.",
+  "duracao": "38-50s",
+  "avisos": [
+   "Gera narração, música e legenda queimada dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Pede Blender com o add-on MPFB e placa de vídeo; aqui a base é o estilo zach3d.",
+   "Os fatos precisam de fontes conferidas na web.",
+   "Prompt em inglês: a narração sai em inglês se não for adaptado."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    72,
+    79
+   ]
+  ]
+ },
+ "zackd-caixote-ajustes": {
+  "estiloBase": "zach3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "blender",
+   "mpfb",
+   "python",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "Voz paga (ElevenLabs, opcional)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Mesmo esquema de fato real bizarro do prompt Zack D. completo: ato físico estranho, cadeia de causa e efeito e consequência no fim.",
+  "duracao": "não diz",
+  "avisos": [
+   "Este texto traz só 5 ajustes e um trecho cortado; use junto com o prompt completo do Fato real bizarro em 3D.",
+   "Ajustes: legenda sem caixa alta, pessoa visível no primeiro quadro, zoom como movimento de câmera, névoa leve.",
+   "Pede Blender; aqui a base é o estilo zach3d.",
+   "Narração e legenda entram no vídeo; aqui a saída é muda e a narração entra depois."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    7,
+    7
+   ],
+   [
+    12,
+    12
+   ]
+  ]
+ },
+ "explicador-dinheiro-2d": {
+  "estiloBase": "canvas",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper",
+   "numpy"
+  ],
+  "pacotesNpm": [
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "python",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "pypkg:faster_whisper",
+   "pypkg:numpy",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Pergunta sobre um fato de [seu tema] que parece impossível: número chocante, nada estava errado, estrago, causas simples e quem ganhou.",
+  "duracao": "45-70s (curto) ou 8-15min (longo)",
+  "avisos": [
+   "Precisa de um evento real e atual de dinheiro: o agente busca os fatos na web.",
+   "Gera narração, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Não queima legenda: o texto fica nas placas e nos cartões pretos do próprio desenho.",
+   "Tem versão longa de 8 a 15 minutos; para Short, use a curta."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "passo-a-passo-faceless": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "blender",
+   "python",
+   "narracao",
+   "whisper",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs"
+  ],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Não define roteiro: é uma história narrada qualquer passando pelas etapas de voz, desenho, cenário, som e legenda.",
+  "duracao": "não diz",
+  "avisos": [
+   "Não é um prompt pronto, é a descrição das etapas do estilo Ricksclips; use um dos prompts Ricksclips para produzir.",
+   "A narração é com ElevenLabs (pago); aqui dá para trocar pela voz local.",
+   "Usa Blender para o cenário; aqui usamos o kit de cartões 2D em mundo 3D.",
+   "Legenda e som entram no vídeo; aqui a saída é muda e a narração entra depois."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "ricksclips-blender": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper",
+   "numpy"
+  ],
+  "pacotesNpm": [
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "blender",
+   "python",
+   "playwright",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "pypkg:faster_whisper",
+   "pypkg:numpy",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "História real com virada: ato que parece absurdo, alguém debocha, o método fica mais estranho e a revelação inverte quem era esperto.",
+  "duracao": "55-70s",
+  "avisos": [
+   "Gera narração, legenda e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Pede Blender com EEVEE para os cenários; aqui usamos o kit de cartões 2D em mundo 3D.",
+   "Prompt em inglês: a narração sai em inglês se não for adaptado."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "ricksclips-opus": {
+  "estiloBase": "mundo3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "numpy",
+   "pillow"
+  ],
+  "pacotesNpm": [
+   "three",
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "python",
+   "narracao",
+   "pypkg:numpy",
+   "pypkg:PIL",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (sugerido para gravar a voz)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Fato absurdo sem preparação, cenário em uma linha, batidas que escalam com deboche e virada que revela o mecanismo, com ironia nas últimas palavras.",
+  "duracao": "igual à narração (padrão 30s)",
+  "avisos": [
+   "Apesar da ficha citar Blender, o prompt é todo em three.js r160 com Playwright.",
+   "Espera um arquivo de narração pronto e cronometra tudo por ele; gere a voz antes.",
+   "Música e efeitos são sintetizados no vídeo; aqui a saída é muda e o áudio entra depois.",
+   "Prompt em inglês: o roteiro sai em inglês se não for adaptado."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "ricksclips-threejs": {
+  "estiloBase": "mundo3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper",
+   "numpy",
+   "soundfile",
+   "kokoro-onnx",
+   "yt-dlp"
+  ],
+  "pacotesNpm": [
+   "three",
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "python",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "pypkg:faster_whisper",
+   "pypkg:numpy",
+   "pypkg:soundfile",
+   "pypkg:kokoro_onnx",
+   "pypkg:yt_dlp",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "História real com virada em esqueleto fixo de linhas: gancho absurdo, deboche citado, herói calado, escalada em três e explicação que derruba o zombador.",
+  "duracao": "55-75s",
+  "avisos": [
+   "Gera narração, legendas e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Baixa legendas de Shorts de referência com yt-dlp para estudar o roteiro.",
+   "Codifica o vídeo dentro da página com WebCodecs na GPU.",
+   "Prompt em inglês: a narração sai em inglês se não for adaptado."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "ricksclips-json-casanova": {
+  "estiloBase": "mundo3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "numpy",
+   "pillow",
+   "imageio-ffmpeg",
+   "kokoro-onnx",
+   "soundfile"
+  ],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "narracao",
+   "kokoro",
+   "pypkg:numpy",
+   "pypkg:PIL",
+   "pypkg:kokoro_onnx",
+   "pypkg:soundfile"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Fato absurdo sem preparação, cenário curto, batidas que escalam com deboche e virada que explica o mecanismo, terminando numa ironia.",
+  "duracao": "igual à narração (padrão 30s)",
+  "avisos": [
+   "Gera narração local, legendas e áudio sintetizado dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Roda no Chrome ou Edge instalado em modo headless, sem Node nem Playwright.",
+   "Confere os fatos na web e marca o que é lenda.",
+   "Prompt em inglês: a narração sai em inglês se não for adaptado."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    63,
+    63
+   ]
+  ]
+ },
+ "whatif-roblox-2d": {
+  "estiloBase": "canvas",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper",
+   "numpy",
+   "pillow",
+   "playwright"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "playwright",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional)",
+   "Mixkit (música e efeitos grátis)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Pergunta 'e se...?' que cruza [uma dor do dia a dia] com [uma regra do jogo], escalando em DIA 1, 2 e 3, com virada, desfecho invertido e rebobinada que emenda o fim no começo.",
+  "duracao": "40-45s",
+  "avisos": [
+   "Gera narração com vozes de personagens, legendas, música e efeitos dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois.",
+   "Música e efeitos do prompt vêm do Mixkit (download); ElevenLabs é opcional, Kokoro serve de graça.",
+   "Também pede capa e texto de upload, que ficam fora do nosso pipeline.",
+   "Não usar logos reais do Roblox nem personagens de outros criadores."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    26,
+    26
+   ],
+   [
+    93,
+    93
+   ]
+  ]
+ },
+ "whatif-roblox-singh": {
+  "estiloBase": "canvas",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "numpy",
+   "playwright"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "playwright",
+   "narracao",
+   "kokoro"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Pergunta 'e se...?' com [uma regra do jogo] em 8 batidas: ganho crescente por dias, virada em que [personagem B] reverte a vantagem, perda total e desfecho invertido com rebobinada em loop.",
+  "duracao": "40-42s",
+  "avisos": [
+   "Sintetiza trilha e efeitos em numpy e legenda dentro do vídeo; aqui a saída é muda e a narração e as legendas entram depois.",
+   "Narração é opcional no prompt (Kokoro ou Piper); o vídeo funciona só com legendas.",
+   "Não usar logos reais do Roblox nem personagens de outros criadores."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    24,
+    24
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    33,
+    33
+   ]
+  ]
+ },
+ "historia-10min-infographics": {
+  "estiloBase": "hfExplicativo",
+  "motor": "imagens-ia",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper",
+   "opencv-python",
+   "pillow",
+   "numpy",
+   "playwright"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "playwright",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "geradorImagem",
+   "opc:codex-imagem",
+   "opc:elevenlabs",
+   "pypkg:cv2"
+  ],
+  "pagoOuExterno": [
+   "GPT Image 2 (ou outro gerador com referência)",
+   "ElevenLabs (opcional)",
+   "Pixabay (música)",
+   "Mixkit (efeitos)"
+  ],
+  "viavelLocal": "nao",
+  "formatoRoteiro": "História longa narrada em capítulos, com um lugar novo a cada poucos segundos e personagens encenando cada frase.",
+  "duracao": "10min",
+  "avisos": [
+   "Depende de cerca de 60 imagens geradas por IA (cenários e folhas de personagem em fundo verde) que o código recorta e anima.",
+   "Formato próprio de 10 minutos em 16:9; para Short, encurte e passe para vertical.",
+   "Gera narração, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Prompt em etapas com teste de visual e aprovação: cole no Claude Code em conversa."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "canal-infografico": {
+  "estiloBase": "hfExplicativo",
+  "motor": "imagens-ia",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper",
+   "opencv-python",
+   "pillow",
+   "numpy",
+   "playwright"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "playwright",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "geradorImagem",
+   "opc:codex-imagem",
+   "opc:elevenlabs",
+   "pypkg:cv2"
+  ],
+  "pagoOuExterno": [
+   "GPT Image 2 (ou outro gerador com referência)",
+   "ElevenLabs (opcional)",
+   "Pixabay (música)",
+   "Mixkit (efeitos)"
+  ],
+  "viavelLocal": "nao",
+  "formatoRoteiro": "Máquina de canal: cada vídeo sorteia um formato de roteiro (cronológico, contagem regressiva, mito vs verdade, escalada de 'e se', siga o dinheiro etc.) e um tipo de gancho.",
+  "duracao": "1-10min",
+  "avisos": [
+   "Primeiro roda um setup longo que cria uma skill, um DNA de canal sorteado e um motor reutilizável; só depois faz vídeos.",
+   "Depende de imagens geradas por IA (cerca de 12 por minuto) recortadas e animadas em código.",
+   "Formato horizontal 16:9 de 1 a 10 minutos; para Short, encurte e passe para vertical.",
+   "Gera narração, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "kurzgesagt-ciencia": {
+  "estiloBase": "hfExplicativo",
+  "motor": "imagens-ia",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "opencv-python",
+   "pillow",
+   "numpy",
+   "scipy",
+   "librosa",
+   "faster-whisper",
+   "playwright"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "playwright",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "geradorImagem",
+   "opc:codex-imagem",
+   "opc:elevenlabs",
+   "pypkg:cv2",
+   "pypkg:librosa"
+  ],
+  "pagoOuExterno": [
+   "GPT Image 2 (ou outro gerador com referência)",
+   "ElevenLabs (opcional)"
+  ],
+  "viavelLocal": "nao",
+  "formatoRoteiro": "Explicativo científico em sete partes: gancho visual, pergunta, contexto, mecanismo, consequências, virada surpreendente e conclusão com retorno ao início.",
+  "duracao": "55-65s (ou 90-110s no modo promocional)",
+  "avisos": [
+   "Depende de assets gerados por IA (cenários, personagens e props separados) que o código recorta e anima.",
+   "Pede um vídeo de referência anexado e pesquisa com checagem de fatos.",
+   "Saída 16:9 a 60 fps; para Short, adapte para vertical.",
+   "Gera narração, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "kurzgesagt-whatif": {
+  "estiloBase": "explicativo",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "kokoro-onnx",
+   "faster-whisper",
+   "playwright"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "python",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional)",
+   "Trilha e efeitos livres de royalties (download)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Pergunta 'e se...?' em que [o evento] acontece na palavra, a câmera recua para mostrar a escala, mergulha no pessoal, mostra a consequência com contador ao vivo, escala, faz uma piada com o mascote e fecha no título.",
+  "duracao": "30s",
+  "avisos": [
+   "Tudo em código (canvas 2D + WebGL para planetas), sem imagens de IA.",
+   "Saída 16:9; para Short, adapte o enquadramento para vertical.",
+   "Gera narração com legendas em pílula, trilha e efeitos baixados; aqui a saída é muda e a narração entra depois.",
+   "Sem chave do ElevenLabs, o prompt já prevê Kokoro local."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    32,
+    32
+   ]
+  ]
+ },
+ "whatif-3d-cartoon": {
+  "estiloBase": "zach3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "opencv-python",
+   "faster-whisper",
+   "playwright"
+  ],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "playwright",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "opc:elevenlabs",
+   "pypkg:cv2"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Pergunta 'e se...?' científica: gancho, primeira consequência, explicação em diagrama, efeitos no dia a dia, escalada, lado ruim inesperado e virada final.",
+  "duracao": "75-85s",
+  "avisos": [
+   "Aceita Blender ou three.js; aqui usamos three.js como base.",
+   "Pede vídeo de referência anexado e checagem de fatos com links de fonte (busca na web).",
+   "Gera narração, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Duração acima de 60s; para Short, encurte."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "stickman-assalto": {
+  "estiloBase": "palitoCartoon",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "acervo"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Esquete curta de quatro cenas com diálogo em texto na tela em que [personagem A] e [personagem B] invertem a expectativa numa única punchline, fechando num corte para reação.",
+  "duracao": "12-14s",
+  "avisos": [
+   "O final é um clipe real de reação (meme de pessoa real rindo), que não é feito em código: precisa ser fornecido ou trocado por uma reação animada.",
+   "Usar imagem de pessoa real exige cuidado com direitos e uso de imagem.",
+   "Diálogo aparece como texto grande na tela e há risada no fim; aqui a saída é muda e legenda e som entram depois."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    19,
+    19
+   ],
+   [
+    23,
+    57
+   ]
+  ]
+ },
+ "parabola-pictogramas": {
+  "estiloBase": "palitoLinha",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "numpy",
+   "scipy",
+   "opencv-python",
+   "pillow"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "pypkg:cv2",
+   "pypkg:scipy"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Parábola sem fala em duas raias lado a lado (pior e melhor escolha) com contador de tempo, 4-5 batidas que escalam, divergência final e punchline em duas linhas.",
+  "duracao": "14-18s",
+  "avisos": [
+   "Render feito em Python (esqueleto com cinemática direta), não em HTML canvas como diz a ficha.",
+   "Saída 720x1280; aqui renderizamos em 1080x1920.",
+   "Sintetiza trilha e efeitos em numpy dentro do vídeo; aqui a saída é muda e o som entra depois.",
+   "Não tem narração: o texto é só rótulos, contador e punchline."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    29,
+    29
+   ],
+   [
+    38,
+    38
+   ]
+  ]
+ },
+ "terror-monstro-assustado": {
+  "estiloBase": "bonecos2d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Terror invertido: [a ameaça] se aproxima de [alguém que parece frágil], o suspense cresce e a vítima faz algo inesperado que vira o jogo contra a ameaça.",
+  "duracao": "não diz",
+  "avisos": [
+   "O texto não é um prompt técnico: é um artigo com a fórmula da série e termina cortado no meio da frase.",
+   "Não define ferramentas nem visual; o agente precisa escolher estilo e montar 5-8 planos.",
+   "O artigo sugere IA para gerar visuais de forma genérica; aqui fazemos em código."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    15,
+    25
+   ],
+   [
+    47,
+    51
+   ],
+   [
+    55,
+    71
+   ],
+   [
+    101,
+    105
+   ]
+  ]
+ },
+ "whatif-dobrando-lowpoly": {
+  "estiloBase": "tresLowpoly",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "narracao"
+  ],
+  "pagoOuExterno": [
+   "LowPolyPad (citado como opção)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Pergunta 'e se...?' em que [uma ação do dia a dia] dobra a cada vez, com consequências físicas cada vez maiores até o limite e uma reviravolta no fim.",
+  "duracao": "não diz",
+  "avisos": [
+   "Prompt incompleto: os modelos de prompt estão cortados e só sobra a fórmula do formato.",
+   "Cita Blender ou ferramentas de 3D por IA (LowPolyPad); aqui usamos three.js low-poly como base.",
+   "Pede tom científico sério e personagem fixo de moletom vermelho; a narração entra depois."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    11
+   ],
+   [
+    42,
+    42
+   ],
+   [
+    51,
+    51
+   ]
+  ]
+ },
+ "doc-al-capone": {
+  "estiloBase": "canvas",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "narracao",
+   "acervo"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Documentário cinematográfico narrado sobre [seu tema], seguindo os tempos de uma narração pronta.",
+  "duracao": "não diz",
+  "avisos": [
+   "Prompt incompleto: a parte com os tempos das falas foi cortada.",
+   "Pede narração em áudio pronta e imagens de referência anexadas; fotos de época podem precisar de busca na web.",
+   "Tudo desenhado em canvas, sem vídeo de IA nem banco de imagens."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    7
+   ]
+  ]
+ },
+ "anime-2d-blender": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "blender"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Curta de anime com muitos planos curtos, contado só pela imagem e pela trilha orquestral.",
+  "duracao": "92s",
+  "avisos": [
+   "Prompt incompleto: o texto para no meio e o código citado está num repositório externo.",
+   "Pede Blender + Python com contorno e pintura por script; aqui usamos three.js cel-shaded como base.",
+   "O original levou cerca de 30 horas com agentes em paralelo; trilha sintetizada entra depois, aqui a saída é muda.",
+   "Duração acima de 60s; para Short, encurte."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "canal-3d-blender-mac": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "blender",
+   "narracao",
+   "whisper"
+  ],
+  "pagoOuExterno": [
+   "OmniVoice (clonagem de voz local)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Episódio longo em 3D com dezenas de planos narrados, montado em segmentos legendados.",
+  "duracao": "8min",
+  "avisos": [
+   "Não é um prompt: é um relato de workflow com dicas de render no Blender EEVEE.",
+   "Pede Blender; aqui usamos three.js como base.",
+   "Usa voz clonada e legenda dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Formato de 8 minutos; para Short, encurte."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "loop-fisica-maquina": {
+  "estiloBase": "canvas",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "pymunk",
+   "opencv-python",
+   "numpy"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "pypkg:pymunk",
+   "pypkg:cv2"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Loop satisfatório sem fala: uma bolinha vira ondas cada vez maiores a cada golpe da máquina, até a máquina destruir o anel e o fim emendar no começo.",
+  "duracao": "20s",
+  "avisos": [
+   "Feito em Python com pymunk e OpenCV, não em navegador.",
+   "Sintetiza efeitos sonoros em numpy dentro do vídeo; aqui a saída é muda e o som entra depois.",
+   "Não tem narração nem texto na tela.",
+   "Traz 6 máquinas diferentes no mesmo prompt."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "explicador-ciencia-mascote": {
+  "estiloBase": "explicativo",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "narracao",
+   "whisper",
+   "kokoro"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Explicativo científico guiado pela narração: afirmação surpreendente, o problema, a resposta com grande revelação, a prova, ligação com hoje e a última frase vira o título.",
+  "duracao": "~60s + 8s de tela final",
+  "avisos": [
+   "Parte da narração pronta do usuário: a voz dita o tempo de cada palavra.",
+   "Gera legendas em pílula, trilha e efeitos dentro do vídeo e um .srt; aqui a saída é muda e narração e legendas entram depois.",
+   "Padrão 16:9, com opção vertical 1080x1920.",
+   "O arquivo também traz a explicação geral dos loops de física antes do prompt."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    43,
+    43
+   ]
+  ]
+ },
+ "infografico-vetor-ia": {
+  "estiloBase": "hfExplicativo",
+  "motor": "imagens-ia",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "whisper",
+   "geradorImagem",
+   "opc:codex-imagem"
+  ],
+  "pagoOuExterno": [
+   "GPT Image (ou imagens enviadas pelo usuário)"
+  ],
+  "viavelLocal": "nao",
+  "formatoRoteiro": "Pergunta 'e se...?' respondida em linha do tempo de consequências (minutos, horas, dias, semanas), com cartão de virada e resposta surpreendente no fim.",
+  "duracao": "não diz (definida pela narração)",
+  "avisos": [
+   "Cada cena é uma imagem gerada por IA; o código só faz câmera, placas, contadores e transições por cima.",
+   "Parte de uma narração pronta do usuário.",
+   "Gera trilha e efeitos e um .srt; aqui a saída é muda e narração e legendas entram depois.",
+   "Saída 16:9; para Short, adapte para vertical."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    1,
+    1
+   ]
+  ]
+ },
+ "cartoon-2d-cenario-3d": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "blender",
+   "narracao",
+   "whisper"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "História absurda curta: gancho com o protagonista no primeiro segundo, batidas rápidas, virada absurda, punchline e último plano que retoma o primeiro.",
+  "duracao": "30-45s",
+  "avisos": [
+   "Pede Blender; aqui usamos three.js (cartões 2D em mundo 3D) como base.",
+   "Parte de uma narração pronta do usuário, com boca mexendo pelo volume da voz.",
+   "Gera legendas de 1-2 palavras, trilha e efeitos dentro do vídeo; aqui a saída é muda e narração e legendas entram depois."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "documentario-3d-evidencias": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "blender",
+   "narracao",
+   "whisper"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Caso real contado pelas provas: abre no objeto ou número mais marcante, mostra o contexto, o momento em que deu errado, as evidências uma a uma, a revelação e o saldo final.",
+  "duracao": "não diz (~60s no exemplo)",
+  "avisos": [
+   "Pede Blender; aqui usamos three.js realista como base.",
+   "Parte de uma história e narração prontas do usuário.",
+   "Padrão 16:9 com opção vertical; trilha e efeitos entram depois, aqui a saída é muda.",
+   "Não mostrar rostos de pessoas reais nem logos sem confirmação."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "cartoon-3d-threejs-twist": {
+  "estiloBase": "tresToon",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "numpy",
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "three",
+   "puppeteer"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "narracao",
+   "whisper",
+   "kokoro",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs",
+   "Pixabay/Mixkit (efeitos)"
+  ],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Alguém faz algo estranho já no primeiro quadro, a situação escala e uma cena explicativa revela o motivo real como reviravolta, fechando na imagem final.",
+  "duracao": "45-60s",
+  "avisos": [
+   "A voz do prompt é ElevenLabs (paga); aqui dá para trocar por Kokoro.",
+   "Gera narração, legenda de duas palavras, efeitos e som ambiente dentro do vídeo; aqui a saída é muda e narração e legendas entram depois.",
+   "Efeitos sonoros vêm de download no Pixabay/Mixkit."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "ui-motion-morph": {
+  "estiloBase": "hfInterface",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "numpy",
+   "playwright"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "playwright",
+   "hyperframes"
+  ],
+  "pagoOuExterno": [
+   "Mixkit (música grátis)"
+  ],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Sequência contínua sem corte em que uma única forma vira 8-12 telas de interface, uma por batida, e volta ao início em loop.",
+  "duracao": "7 compassos a 120 BPM (~14s)",
+  "avisos": [
+   "O tempo inteiro segue a batida de uma música baixada (Mixkit); sem ela, use uma grade de 120 BPM fixa.",
+   "Saída quadrada 1440x1440; aqui renderizamos em 1080x1920.",
+   "Música e sons de interface ficam dentro do vídeo no prompt; aqui a saída é muda e o som entra depois.",
+   "Sem narração."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "whatif-espaco-kurzgesagt": {
+  "estiloBase": "canvas",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "kokoro-onnx",
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "python",
+   "narracao",
+   "kokoro",
+   "whisper",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (opcional; sem chave usa Kokoro local)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Pergunta 'e se [seu tema]?' em que o evento acontece na primeira palavra, recua para mostrar a escala, mergulha no espectador, mostra a consequência com contador ao vivo, escala, faz uma piada com [personagem] e fecha com retomada e título.",
+  "duracao": "30s",
+  "avisos": [
+   "Gera narração, música e efeitos dentro do vídeo; aqui a saída é muda e a narração e a legenda entram depois.",
+   "O original é horizontal 1920x1080; aqui adaptamos para vertical 1080x1920.",
+   "Arquivo único em canvas 2D + WebGL com seek(t), renderizado quadro a quadro pelo Playwright.",
+   "Pede música e efeitos baixados de bancos grátis: o agente vai buscar na web."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    8,
+    8
+   ],
+   [
+    22,
+    22
+   ]
+  ]
+ },
+ "aula-explicada-reel": {
+  "estiloBase": "hfExplicativo",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "kokoro",
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "hyperframes",
+   "gsap"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "hyperframes",
+   "python",
+   "narracao",
+   "kokoro",
+   "whisper"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Gancho de duas linhas (problema e promessa), de 3 a 7 pontos numerados cada um com demonstração animada, e fecho que paga o gancho e volta ao primeiro quadro em loop.",
+  "duracao": "30-60s",
+  "avisos": [
+   "Gera narração, legenda palavra a palavra, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Feito em HyperFrames com GSAP e um apresentador em SVG com boca sincronizada pelo volume da voz.",
+   "Prompt mostra o roteiro antes de gravar: cole no Claude Code em conversa.",
+   "Efeitos sonoros baixados de bancos grátis exigem acesso à web."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "serie-sobrevivencia-cartoon": {
+  "estiloBase": "canvas",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao",
+   "opc:elevenlabs"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (vozes dos personagens)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Episódio de série com ameaça ou número na tela nos 2 primeiros segundos, timeline plano a plano e gancho de continuação no último plano.",
+  "duracao": "35s",
+  "avisos": [
+   "Gera vozes, boca sincronizada e legenda palavra a palavra dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Primeiro cria uma skill de episódio e escreve a timeline; só depois constrói, então funciona melhor em conversa.",
+   "O original grava em WebM por um botão no navegador; aqui o render é quadro a quadro em MP4.",
+   "O herói deve ser desenhado por um único módulo para ficar igual em todos os episódios."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    26,
+    26
+   ]
+  ]
+ },
+ "documentario-games-edicao": {
+  "estiloBase": "explicativo",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "opencv-python",
+   "pillow",
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "playwright",
+   "whisper",
+   "acervo",
+   "pypkg:cv2",
+   "pypkg:PIL"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Documentário narrado sobre [seu tema] em que cada frase recebe a prova visual certa: mapas comparados, antes e depois em diagonal, contadores e tipografia de impacto.",
+  "duracao": "~74s na referência; o usuário define",
+  "avisos": [
+   "É edição de material real: precisa do vídeo de referência, da narração e da pasta de gameplay/trailers do usuário.",
+   "Formato horizontal 16:9 para YouTube; para Short, adapte para vertical e encurte.",
+   "Mixa narração, música e efeitos no vídeo; aqui a saída é muda e o áudio entra depois.",
+   "Prompt com várias paradas de aprovação (plano, rough cut, render final): use em conversa."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    88,
+    94
+   ]
+  ]
+ },
+ "roblox-historia-3d-threejs": {
+  "estiloBase": "tresVoxel",
+  "motor": "conversa",
+  "precisaWeb": true,
+  "pacotesPython": [],
+  "pacotesNpm": [
+   "three",
+   "playwright"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "playwright",
+   "narracao"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "História de 60s no molde de um viral de referência: gancho com [premissa estranha], desenvolvimento, reviravolta com pausa antes e desfecho.",
+  "duracao": "60s",
+  "avisos": [
+   "São vários prompts colados em sequência mais rodadas de notas de diretor: use em conversa no Claude Code.",
+   "Parte de um vídeo viral de referência que o usuário precisa achar.",
+   "Gera voz, legenda palavra a palavra e trilha de fundo; aqui a saída é muda e a narração entra depois."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    7,
+    7
+   ]
+  ]
+ },
+ "roblox-terror-blender": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "numpy",
+   "pillow",
+   "faster-whisper"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "blender",
+   "narracao",
+   "whisper",
+   "opc:elevenlabs",
+   "pypkg:numpy",
+   "pypkg:PIL"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs (voz do narrador)"
+  ],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Terror de regra: [regra que todos obedecem] no gancho, o preço de quebrá-la, [herói] quebra por alguém que ama, perseguição, apagão em silêncio e reviravolta revelando o motivo real.",
+  "duracao": "40-50s",
+  "avisos": [
+   "Pede Blender; aqui usamos three.js com bonecos de blocos como base.",
+   "Gera narração, voz do monstro, legenda, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Pede cerca de 36 cortes curtos sincronizados por palavra; o ritmo depende da narração final.",
+   "Sons e fonte vêm de bancos grátis da web."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "short-2d-narracao-livre": {
+  "estiloBase": "anidoodle",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "narracao"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Roteiro livre: o visual acompanha, palavra por palavra, uma narração já pronta entregue pelo usuário.",
+  "duracao": "a da narração",
+  "avisos": [
+   "Precisa da narração e do tempo de cada palavra antes de animar.",
+   "O estilo visual fica a critério do Claude; o resultado varia muito a cada geração.",
+   "O original entrega o MP4 com a narração; aqui a saída é muda e a narração é juntada pelo app."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "stickman-acorrentado-mar": {
+  "estiloBase": "palitoLinha",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "pygame",
+   "moviepy",
+   "numpy"
+  ],
+  "pacotesNpm": [],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "pypkg:pygame",
+   "pypkg:moviepy"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Parábola sem narração com dois personagens na mesma situação: um desiste e afunda, o outro insiste e se liberta.",
+  "duracao": "20s",
+  "avisos": [
+   "Gera ambiente e efeitos sonoros dentro do vídeo; aqui a saída é muda e o áudio entra depois.",
+   "Feito em Pygame + MoviePy; aqui usamos o estilo de palito como base.",
+   "As falas aparecem em balões de texto na tela, sem voz."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    15,
+    15
+   ],
+   [
+    17,
+    24
+   ]
+  ]
+ },
+ "anuncio-objetos-falantes": {
+  "estiloBase": "bonecos2d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "pillow"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "narracao",
+   "pypkg:PIL",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs ou Fish Audio (duas vozes femininas)"
+  ],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Diálogo entre [personagem A] com o problema e [personagem B] que revela [seu negócio] como solução, transformação e botão de CTA no fim.",
+  "duracao": "30s",
+  "avisos": [
+   "Gera duas vozes, boca sincronizada, legenda, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Pede duas vozes brasileiras distintas de serviço pago; com voz local fica menos natural.",
+   "Prompt pergunta negócio, personagem e CTA antes de produzir: cole em conversa."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    27,
+    29
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ "consultorio-humor-pix": {
+  "estiloBase": "bonecos2d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "pillow"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "narracao",
+   "pypkg:PIL",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "ElevenLabs ou Fish Audio (uma voz por personagem)"
+  ],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Piada em três tempos: [pergunta séria] ao [especialista], conselho absurdo e reviravolta com um terceiro personagem que muda o desfecho.",
+  "duracao": "28s",
+  "avisos": [
+   "Gera vozes, legenda karaokê, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Várias vozes de serviço pago; com voz local o diálogo perde naturalidade.",
+   "Prompt pergunta o tema antes e mostra o roteiro: use em conversa."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    21,
+    23
+   ]
+  ]
+ },
+ "negocio-escondido-2d-fofo": {
+  "estiloBase": "bonecos2d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "remotionBase",
+   "narracao",
+   "whisper",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "fish.audio (ou outra TTS natural)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Mini história em 6 ou 7 blocos: [cliente] com pressa falha no caminho óbvio, descobre [seu negócio] que estava perto, final feliz e CTA pedindo comentário.",
+  "duracao": "60s",
+  "avisos": [
+   "Gera narração, legenda palavra a palavra, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Pede sons reais de bancos grátis: o agente vai buscar na web.",
+   "É um anúncio disfarçado de história para vender criação de site; troque o CTA se não for o caso."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    10,
+    10
+   ]
+  ]
+ },
+ "tecnica-muda-com-emocao": {
+  "estiloBase": "remotion",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "remotionBase",
+   "narracao",
+   "whisper",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "fish.audio (ou outra TTS natural)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "História curta de problema e salvação em que a técnica do desenho muda sem corte conforme a emoção de cada trecho, até o final feliz colorido e CTA.",
+  "duracao": "60s",
+  "avisos": [
+   "Gera narração, legenda, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Exige um motor de filtros SVG que troca de técnica por máscara orgânica; é o estilo mais trabalhoso deste grupo.",
+   "Pede sons reais de bancos grátis: o agente vai buscar na web."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    10,
+    10
+   ]
+  ]
+ },
+ "traco-a-mao-oficina": {
+  "estiloBase": "tracado",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "remotionBase",
+   "narracao",
+   "whisper",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "fish.audio (ou outra TTS natural)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "História irônica: o problema acontece bem na frente de [herói], [cliente] não o vê e cai no concorrente caro; uma frase explica o porquê e fecha com CTA.",
+  "duracao": "60s",
+  "avisos": [
+   "Gera narração, legenda, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Traço de nanquim que treme feito com filtro SVG trocando a semente a cada 3 quadros.",
+   "Pede sons reais de bancos grátis: o agente vai buscar na web."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    10,
+    10
+   ],
+   [
+    14,
+    14
+   ]
+  ]
+ },
+ "se-a-sua-loja-falasse": {
+  "estiloBase": "tracado",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "remotionBase",
+   "narracao",
+   "whisper",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "fish.audio (ou outra TTS natural)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "[Objeto/lugar] ganha voz e fala com [dono] contra um cronômetro, numa lista rápida de três itens, seguida de virada séria e pedido final.",
+  "duracao": "60s",
+  "avisos": [
+   "Gera narração, legenda, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "A fachada é o personagem (porta boca, janelas olhos); o cronômetro na tela deve casar com a narração.",
+   "Pede sons reais de bancos grátis: o agente vai buscar na web."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    10,
+    10
+   ]
+  ]
+ },
+ "60s-vida-empresario": {
+  "estiloBase": "tracado",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "remotionBase",
+   "narracao",
+   "whisper",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "fish.audio (ou outra TTS natural)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Um dia inteiro de [personagem] em primeira pessoa dividido em blocos por hora, cada um com uma dor concreta, até a virada que revela a causa única e o CTA.",
+  "duracao": "60s",
+  "avisos": [
+   "Gera narração, legenda, música, tique-taque e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "As cores esfriam ao longo do dia e só esquentam no fim; os blocos de hora devem casar com a narração.",
+   "Pede sons reais de bancos grátis: o agente vai buscar na web."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    10,
+    10
+   ],
+   [
+    15,
+    15
+   ]
+  ]
+ },
+ "panfleto-ou-site-serie": {
+  "estiloBase": "tracado",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "remotionBase",
+   "narracao",
+   "whisper",
+   "opc:externo:Fish Audio"
+  ],
+  "pagoOuExterno": [
+   "fish.audio (ou outra TTS natural)"
+  ],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Parte 1 de série de humor com azar crescente dia a dia, terminando num dilema [opção A] x [opção B] em tela dividida para o público decidir nos comentários.",
+  "duracao": "60s",
+  "avisos": [
+   "Gera narração, legenda, música e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "É a parte 1; a parte 2 depende dos comentários do público.",
+   "Pede sons reais de bancos grátis: o agente vai buscar na web."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    10,
+    10
+   ],
+   [
+    14,
+    14
+   ]
+  ]
+ },
+ "fato-real-2d-recorte": {
+  "estiloBase": "bonecos2d",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "remotionBase",
+   "narracao",
+   "whisper",
+   "geradorImagem",
+   "opc:elevenlabs",
+   "opc:externo:Fish Audio",
+   "opc:externo:SDXL"
+  ],
+  "pagoOuExterno": [
+   "SDXL local (GPU NVIDIA) ou gerador de imagem online",
+   "ElevenLabs ou Fish Audio (opcional; aceita voz local)"
+  ],
+  "viavelLocal": "parcial",
+  "formatoRoteiro": "Fato real [seu tema] que já começa na ação com detalhe físico, conta só o que foi checado em fonte e fecha com um CTA de uma frase.",
+  "duracao": "45-55s",
+  "avisos": [
+   "Precisa pesquisar e checar os fatos na web antes do roteiro.",
+   "Os cenários pintados vêm de gerador de imagem (SDXL local com GPU); sem ele, use imagens CC0.",
+   "Gera narração, legenda e som dentro do vídeo, em PT e EN; aqui a saída é muda e a narração entra depois.",
+   "Prompt em etapas com aprovação a cada passo: use em conversa."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    8,
+    8
+   ]
+  ]
+ },
+ "explicativo-raio-x-2d": {
+  "estiloBase": "remotion",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "remotionBase",
+   "narracao",
+   "whisper"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Situação de saúde em segunda pessoa: mostra o erro comum, por que o corpo reage assim, o jeito certo e quando chamar a emergência, com CTA final.",
+  "duracao": "40-50s",
+  "avisos": [
+   "Busca a orientação em fontes de saúde confiáveis na web; nada sem fonte entra.",
+   "Gera narração e legenda dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Um único plano contínuo: a câmera viaja pela prancha sem cortar."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "por-que-3d-toon": {
+  "estiloBase": "tresToon",
+  "motor": "codigo",
+  "precisaWeb": true,
+  "pacotesPython": [
+   "kokoro",
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "remotion",
+   "three",
+   "@remotion/three"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "remotionBase",
+   "narracao",
+   "kokoro",
+   "whisper"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Gancho em segunda pessoa sobre algo banal, origem do comportamento, cena do dia a dia e virada no motivo real perto de 70% do vídeo, com CTA final.",
+  "duracao": "50-75s",
+  "avisos": [
+   "Gera narração, legenda de uma palavra e efeitos dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Confere o motivo do comportamento em fonte confiável na web.",
+   "Formato um pouco longo para Short; para até 60s, encurte."
+  ],
+  "historiaPropria": false,
+  "historiaLinhas": []
+ },
+ "frutas-brigando-3d": {
+  "estiloBase": "blender3d",
+  "motor": "codigo",
+  "precisaWeb": false,
+  "pacotesPython": [
+   "kokoro",
+   "faster-whisper"
+  ],
+  "pacotesNpm": [
+   "remotion"
+  ],
+  "requisitos": [
+   "claude",
+   "ffmpeg",
+   "python",
+   "blender",
+   "remotionBase",
+   "narracao",
+   "kokoro",
+   "whisper"
+  ],
+  "pagoOuExterno": [],
+  "viavelLocal": "sim",
+  "formatoRoteiro": "Briga de 5 a 7 falas entre dois objetos que se provocam, até alguém de fora resolver e os dois ficarem em choque, com CTA final.",
+  "duracao": "20-30s",
+  "avisos": [
+   "Pede Blender; aqui usamos three.js realista como base, com a carinha 2D por cima.",
+   "Gera duas vozes, boca sincronizada e legenda dentro do vídeo; aqui a saída é muda e a narração entra depois.",
+   "Textura realista de fruta em código é difícil; o resultado pode ficar menos fotográfico que o original."
+  ],
+  "historiaPropria": true,
+  "historiaLinhas": [
+   [
+    11,
+    12
+   ]
+  ]
+ }
+}

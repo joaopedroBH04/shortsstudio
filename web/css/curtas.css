@@ -1,0 +1,92 @@
+/* Biblioteca → Curtas de referência (Clacky) e Guia */
+.cr-capa .ck-capa-cheia { overflow: hidden; }
+.cr-poster, .cr-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.cr-video { opacity: 0; transition: opacity .2s ease; }
+.cr-video.on { opacity: 1; }
+.cr-rodape { position: absolute; left: 14px; right: 14px; bottom: 14px; display: flex; flex-direction: column; gap: 5px; text-shadow: 0 2px 12px rgba(0,0,0,.45); transition: transform .18s ease; }
+.cr-rodape b { font-weight: 800; font-size: 19px; line-height: 1.05; letter-spacing: -.4px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.cr-rodape small { font-size: 11.5px; line-height: 1.3; opacity: .88; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ck-cartao:hover .cr-rodape, .ck-cartao:focus-within .cr-rodape { transform: translateY(-52px); }
+@media (hover: none) { .ck-cartao .cr-rodape { transform: translateY(-52px); } }
+.cr-cartao > .ck-acoes .botao.primario { flex: 1; }
+
+/* detalhe */
+.cr-modal .caixa { width: min(1040px, 96vw); }
+.cr-det { display: grid; grid-template-columns: minmax(200px, 300px) 1fr; gap: 22px; align-items: start; }
+.cr-det-midia { position: sticky; top: 0; }
+.cr-det-video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 16px; background: #111; display: block; }
+.cr-det-vazio { display: grid; place-content: center; justify-items: center; gap: 6px; color: #bbb; font-size: 34px; }
+.cr-det-vazio small { font-size: 12.5px; }
+.cr-det-info { min-width: 0; }
+.cr-det-info h4 { margin: 16px 0 6px; font-size: 14px; }
+.cr-credito { color: var(--fraco); font-size: 12.5px; margin: 8px 0 0; }
+.cr-credito a { color: var(--acento-texto, var(--acento)); }
+.cr-reqs { display: grid; gap: 6px; padding: 0; margin: 0 0 8px; list-style: none; }
+.cr-reqs .req { padding: 7px 10px; align-items: center; }
+.cr-reqs .req > div { min-width: 0; }
+.cr-reqs .req small { overflow-wrap: anywhere; }
+.req.opcional .marca-req { background: var(--painel2); color: var(--fraco); }
+.req-opc { font-weight: 500; color: var(--fraco); font-size: 12px; }
+.cr-prompt-cab { display: flex; align-items: center; gap: 8px; }
+.cr-prompt { max-height: 38vh; }
+.cr-gerar, .cr-3d { border-top: 1px solid var(--borda); margin-top: 10px; }
+@media (max-width: 760px) {
+  .cr-det { grid-template-columns: 1fr; }
+  .cr-det-midia { position: static; max-width: 260px; margin: 0 auto; width: 100%; }
+}
+
+/* aviso da referência na tela Criar */
+.cr-ref-criar { border: 1px solid var(--borda); background: var(--painel2); border-radius: 14px; padding: 10px 12px; display: grid; gap: 6px; }
+.cr-ref-criar:empty { display: none; }
+.cr-ref-criar .cr-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.cr-chip { font-size: 12px; border-radius: 99px; padding: 2px 9px; border: 1px solid var(--borda); background: var(--painel); }
+.cr-chip.ok { color: var(--acento-texto, var(--acento)); }
+.cr-chip.falta { color: var(--perigo); border-color: currentColor; }
+.cr-chip.opcional { color: var(--fraco); }
+
+/* skills da comunidade */
+.cr-comunidade { margin-top: 36px; }
+.cr-sk-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.cr-sk { border: 1px solid var(--borda); background: var(--painel); border-radius: 14px; padding: 12px 14px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.cr-sk-topo { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.cr-sk-topo b { font-size: 15px; }
+.cr-sk p { margin: 0; color: var(--fraco); font-size: 13px; }
+.cr-sk .linha-botoes { margin-top: 2px; flex-wrap: wrap; }
+.cr-sk a { overflow-wrap: anywhere; }
+.ck-tag.ok { color: var(--acento-texto, var(--acento)); border-color: currentColor; }
+
+/* guia */
+.bg-passos { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; max-width: 860px; }
+.bg-passo { display: grid; grid-template-columns: 40px 1fr; gap: 14px; border: 1px solid var(--borda); background: var(--painel); border-radius: 16px; padding: 16px 18px; }
+.bg-passo h3 { margin: 4px 0 6px; font-size: 17px; }
+.bg-passo p { margin: 0 0 8px; color: var(--fraco); line-height: 1.5; }
+.bg-num { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; background: var(--acento-claro); color: var(--acento-texto, var(--acento)); }
+.bg-nota { max-width: 860px; margin-top: 16px; }
+.cr-guia-txt { max-height: 60vh; }
+@media (max-width: 600px) { .bg-passo { grid-template-columns: 1fr; gap: 6px; padding: 14px; } }
+
+/* ferramentas: nomes sempre à vista; a conferência deste computador fica recolhida */
+.cr-fers { display: grid; gap: 8px; }
+.cr-fers > .cr-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.cr-verif { border: 1px solid var(--borda); border-radius: 12px; background: var(--painel); }
+.cr-verif > summary { list-style: none; cursor: pointer; padding: 8px 12px; font-size: 13px; font-weight: 600; color: var(--fraco); user-select: none; }
+.cr-verif > summary::-webkit-details-marker { display: none; }
+.cr-verif > summary::before { content: "▸"; display: inline-block; width: 1.1em; }
+.cr-verif[open] > summary::before { content: "▾"; }
+.cr-verif > summary:hover { color: var(--texto); }
+.cr-verif-corpo { padding: 0 10px 10px; }
+
+/* Selo de viabilidade (classificação nossa: server/curtas-ajustes.json) */
+.ck-selo.cr-viavel.ok, :root[data-tema="escuro"] .ck-selo.cr-viavel.ok { background: #D9F5E0; color: #145A2A; }
+.ck-selo.cr-viavel.parcial, :root[data-tema="escuro"] .ck-selo.cr-viavel.parcial { background: #FFF1C9; color: #7A5300; }
+.ck-selo.cr-viavel.pago, :root[data-tema="escuro"] .ck-selo.cr-viavel.pago { background: #FFD9D4; color: #8A1C0E; }
+.cr-avisos { margin: 8px 0; padding-left: 18px; font-size: 13px; line-height: 1.45; }
+.cr-avisos li { margin: 2px 0; }
+.cr-formato { margin: 6px 0 10px; }
+
+/* tempo e tokens estimados */
+.cr-gasto.muito { background: rgba(220, 70, 60, .18); color: #ff8a80; border-color: rgba(220, 70, 60, .45); }
+.cr-gasto.medio { background: rgba(240, 180, 40, .16); color: #ffd27a; border-color: rgba(240, 180, 40, .4); }
+.cr-gasto.pouco { background: rgba(88, 204, 2, .14); color: #9BE15D; border-color: rgba(88, 204, 2, .4); }
+.ck-capa-topo .cr-gasto { font-weight: 700; }
+.abaixo-minimo { color: var(--aviso) !important; font-weight: 600; }

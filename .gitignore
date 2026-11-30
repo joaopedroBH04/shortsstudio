@@ -1,0 +1,19 @@
+# Dados pessoais do usuário: projetos, conexões (chaves de API), perfil dos canais e biblioteca de assets
+data/
+projetos/
+brands/
+assets/
+
+# Ambientes e ferramentas instaladas (o app ajuda a instalar)
+py/
+ferramentas/
+node_modules/
+
+# Lixo
+*.tmp
+*.log
+server/curtas-ajustes.bak*.json
+.DS_Store
+Thumbs.db
+docs/tutorial-claquinho/node_modules/
+docs/tutorial-claquinho/out/
