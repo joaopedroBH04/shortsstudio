@@ -245,7 +245,7 @@ function escreverRoteiro(id, { provedor, modelo, semIA } = {}) {
 let _pw = null;
 async function playwright() {
   if (_pw) return _pw;
-  const cands = [path.join(path.dirname(process.execPath), 'node_modules', 'playwright'), process.env.APPDATA && path.join(process.env.APPDATA, 'npm', 'node_modules', 'playwright'), path.join(RAIZ, 'node_modules', 'playwright')].filter(Boolean);
+  const cands = [path.join(path.dirname(process.execPath), 'node_modules', 'playwright'), process.env.APPDATA && path.join(process.env.APPDATA, 'npm', 'node_modules', 'playwright'), path.join(path.dirname(process.execPath), '..', 'lib', 'node_modules', 'playwright'), path.join(RAIZ, 'node_modules', 'playwright')].filter(Boolean);
   for (const c of cands) { try { await fsp.access(path.join(c, 'package.json')); _pw = c; return c; } catch { /* próximo */ } }
   const r = await rodar(process.platform === 'win32' ? 'npm.cmd' : 'npm', ['root', '-g'], { limiteMs: 20000 }).catch(() => null);
   const g = r?.saida?.trim(); if (g) { const c = path.join(g, 'playwright'); try { await fsp.access(c); _pw = c; return c; } catch { /* sem playwright */ } }

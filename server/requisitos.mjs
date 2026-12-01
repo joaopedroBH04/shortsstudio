@@ -76,7 +76,8 @@ const REQUISITOS = {
     porque: 'A skill desenha as cenas numa página e tira os quadros com um navegador invisível.',
     passos: ['Abra um terminal (PowerShell).', 'Rode: npm.cmd install -g playwright', 'Depois rode: npx.cmd playwright install chromium', AVISO_PS, 'Clique em Verificar.'],
     conferir: async () => {
-      const locais = [path.join(PASTA_NODE, 'node_modules', 'playwright'), path.join(process.env.APPDATA || '', 'npm', 'node_modules', 'playwright')];
+      // Windows: <node>\node_modules ou %APPDATA%\npm; Linux e Mac: <prefixo>/lib/node_modules (npm install -g).
+      const locais = [path.join(PASTA_NODE, 'node_modules', 'playwright'), path.join(process.env.APPDATA || '', 'npm', 'node_modules', 'playwright'), path.join(PASTA_NODE, '..', 'lib', 'node_modules', 'playwright')];
       for (const l of locais) if (await existe(path.join(l, 'package.json'))) return { ok: true, detalhe: 'Instalado em ' + l };
       return { ok: false, detalhe: 'Não achei o Playwright instalado de forma global.' };
     },

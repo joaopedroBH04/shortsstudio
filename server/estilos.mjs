@@ -1,4 +1,5 @@
 // Estilos de vídeo e tipos de conteúdo: textos que viram pedidos para os modelos.
+import { PY_STUDIO, WINDOWS } from './util.mjs';
 
 export const TIPOS_CONTEUDO = [
   { id: 'historia', nome: 'História "Nesse mundo"', guia: 'Abra com a regra absurda do mundo na primeira frase ("Nesse mundo, ..."). Narrador em primeira pessoa com um problema por causa da regra. Virada emocional no fim, na última ou penúltima frase.', cta: "Comenta qual regra você queria no seu mundo." },
@@ -234,12 +235,19 @@ export function pedidoAgente({ estilo, projeto, frases, duracao, extra, instruca
     '- Simule o que é pano, cabelo, água e partículas; faça por poses-chave o que é personagem.',
     'Revisão obrigatória antes de entregar: tire de 8 a 12 quadros de saida.mp4, mais concentrados nos momentos-chave (pousos, entradas, cortes), olhe um por um e corrija pé deslizando, entrada simultânea, plano sem foco e movimento linear.',
     '',
-    'Ambiente: Windows, Node 24, ffmpeg no PATH. Python: F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe (não há "python" no PATH). No PowerShell use npm.cmd e npx.cmd (os .ps1 estão bloqueados). Playwright global já instalado. Não peça confirmação: decida e siga.',
+    ambienteDoAgente(),
     extra ? `\nPedido do usuário para este vídeo: ${extra}` : '',
     '',
     `Frases (${frases.length}):`,
     ...frases.map((f, i) => `${i + 1}. [${f.inicio.toFixed(2)}–${f.fim.toFixed(2)}] ${f.texto}`),
   ].join('\n');
+}
+
+// Linha "Ambiente" do pedido: diz ao agente em que sistema ele está, para ele não tentar npm.cmd no Linux nem caminhos F:\ no Mac.
+function ambienteDoAgente() {
+  if (WINDOWS) return 'Ambiente: Windows, Node 24, ffmpeg no PATH. Python: F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe (não há "python" no PATH). No PowerShell use npm.cmd e npx.cmd (os .ps1 estão bloqueados). Playwright global já instalado. Não peça confirmação: decida e siga.';
+  const sistema = process.platform === 'darwin' ? 'macOS' : 'Linux';
+  return `Ambiente: ${sistema}, Node ${process.version}, ffmpeg no PATH, shell bash. Python: ${PY_STUDIO}. Use npm e npx (onde este pedido disser npm.cmd ou npx.cmd, use npm e npx). Playwright global já instalado: se require('playwright') não achar o pacote, rode o script com NODE_PATH igual à saída de "npm root -g". Não peça confirmação: decida e siga.`;
 }
 
 // Folha de personagem: a mesma pessoa de vários ângulos e com várias expressões, para servir de referência.
