@@ -17,3 +17,5 @@ server/curtas-ajustes.bak*.json
 Thumbs.db
 docs/tutorial-claquinho/node_modules/
 docs/tutorial-claquinho/out/
+__pycache__/
+*.pyc
