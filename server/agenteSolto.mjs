@@ -137,6 +137,10 @@ export async function acompanharAgente(pasta, aoLog, sinal = {}) {
       cursor = c;
       aoLog('[o programa reiniciou; continuo acompanhando o mesmo trabalho]');
     } catch { /* sem log ainda */ }
+  } else {
+    // Trabalho retomado (--continue): o log já traz a rodada anterior, inclusive o "result" dela.
+    // Lê só o que veio depois do início desta rodada; senão o resultado velho encerra a tarefa na hora.
+    pos = cursor = logInicio;
   }
   for (;;) {
     if (sinal.cancelado) { await pararAgente(pasta); return { ok: false, cancelado: true, erro: 'Cancelado.' }; }
@@ -150,7 +154,7 @@ export async function acompanharAgente(pasta, aoLog, sinal = {}) {
         if (!l.trim()) continue;
         let ev; try { ev = JSON.parse(l); } catch { aoLog(resumir(l, 240)); continue; }
         contarUso(ev, inicioLinha);
-        if (ev.type === 'result') resultado = ev;
+        if (ev.type === 'result' && inicioLinha >= logInicio) resultado = ev;
         if (ev.type === 'rate_limit_event' && ev.rate_limit_info?.resetsAt) voltaEm = ev.rate_limit_info.resetsAt * 1000;
         for (const x of linhas(ev)) aoLog(x);
       }
