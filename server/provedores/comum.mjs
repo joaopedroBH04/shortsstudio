@@ -5,6 +5,7 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { CLAUDE_EXE, PY_STUDIO, PY_VOZ } from '../util.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 export const RAIZ = path.resolve(AQUI, '..', '..');                 // F:\pure\ShortsStudio
@@ -12,10 +13,10 @@ export const PASTA_PY = path.join(RAIZ, 'server', 'py');
 
 // Caminhos padrão desta máquina; cada um pode ser trocado por variável de ambiente ou pelo cfg.
 export const PADRAO = {
-  claude: process.env.SHORTS_CLAUDE || 'C:\\Users\\Mastof\\.local\\bin\\claude.exe',
-  pyKokoro: process.env.SHORTS_PY_KOKORO || 'F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe',
-  hfHome: process.env.SHORTS_HF_HOME || 'F:\\pure\\ShortsAnimados\\tts\\.hf',
-  pyStudio: process.env.SHORTS_PY || path.join(RAIZ, 'py', '.venv', 'Scripts', 'python.exe'),
+  claude: CLAUDE_EXE,
+  pyKokoro: PY_VOZ,
+  hfHome: process.env.SHORTS_HF_HOME || (process.platform === 'win32' ? 'F:\\pure\\ShortsAnimados\\tts\\.hf' : path.join(RAIZ, 'py', '.hf')),
+  pyStudio: PY_STUDIO,
   piperVozes: process.env.SHORTS_PIPER || path.join(RAIZ, 'py', 'piper'),
   ffmpeg: process.env.SHORTS_FFMPEG || 'ffmpeg',
   ffprobe: process.env.SHORTS_FFPROBE || 'ffprobe',
@@ -122,7 +123,12 @@ export function mensagemDeErro(corpo) {
     const e = j.error ?? j.detail ?? j.message ?? j.errors ?? j;
     if (typeof e === 'string') return e;
     return e.message || e.msg || e.status || JSON.stringify(e).slice(0, 400);
-  } catch { return String(corpo).slice(0, 400); }
+  } catch {
+    const t = String(corpo);
+    // Corpo binário (uma imagem no lugar do erro, por exemplo) não ajuda ninguém: não vai para a mensagem.
+    if (/[\u0000-\u0008\u000e-\u001f\ufffd]/.test(t.slice(0, 2000))) return '';
+    return t.slice(0, 400);
+  }
 }
 
 /** Erro HTTP com explicação em português. `nome` = nome do provedor. */

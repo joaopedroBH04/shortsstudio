@@ -43,7 +43,8 @@ export function montar(projeto, opcoes = {}) {
     const m = projeto.midia.find((x) => x.id === opcoes.videoInteiro);
     tVid.clipes.push({ id: novoId(), tipo: 'video', midia: m.id, nome: m.nome, inicio: 0, duracao: Math.min(total, m.duracao || total), corte: 0, velocidade: 1, volume: 0, fadeIn: 0, fadeOut: 0, x: 0, y: 0, escala: 1, rot: 0, opacidade: 1, ajuste: 'cobrir' });
   } else if (opcoes.visuais?.some(Boolean)) {
-    let ultimo = null;
+    // Cena que falhou repete a anterior; se a primeira falhar, o gancho usa a primeira que deu certo (nunca abre só com o fundo).
+    let ultimo = opcoes.visuais.find(Boolean);
     nar.frases.forEach((f, i) => {
       const id = opcoes.visuais[i] ?? ultimo; if (!id) return; ultimo = id;
       const m = projeto.midia.find((x) => x.id === id); if (!m) return;

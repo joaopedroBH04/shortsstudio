@@ -9,12 +9,12 @@ import fs from 'node:fs';
 import fsp from 'node:fs/promises';
 import path from 'node:path';
 import * as projetos from './projetos.mjs';
-import { PASTA_DADOS, RAIZ, nomeSeguro, novoId, rodar, sondar } from './util.mjs';
+import { PASTA_DADOS, PY_VOZ, RAIZ, nomeSeguro, novoId, rodar, sondar } from './util.mjs';
 
 const PASTA_FONTES = path.join(PASTA_DADOS, 'fontes');
 const ARQ_LOTES = path.join(PASTA_DADOS, 'cortes.json');
 const ID_FONTE = /^[a-z0-9]{6,16}$/;
-const PY_ROSTO = process.env.SHORTS_PY_ROSTO || process.env.SHORTS_PY_KOKORO || 'F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe';
+const PY_ROSTO = process.env.SHORTS_PY_ROSTO || PY_VOZ;
 const YTDLP = process.env.SHORTS_YTDLP || 'F:\\pure\\ShortsAnimados\\tts\\.venv-cb\\Scripts\\yt-dlp.exe';
 const ROSTO_PY = path.join(RAIZ, 'server', 'py', 'rosto.py');
 

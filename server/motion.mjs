@@ -26,7 +26,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
-import { PASTA_DADOS, RAIZ, novoId, nomeSeguro, rodar, RESPONDIDO } from './util.mjs';
+import { PASTA_DADOS, PY_STUDIO, RAIZ, novoId, nomeSeguro, rodar, RESPONDIDO } from './util.mjs';
 import * as projetos from './projetos.mjs';
 import { criarTarefa, provedores, cfgDe } from './gerar.mjs';
 import { compor, batida } from './motion/musica.mjs';
@@ -34,7 +34,7 @@ import { compor, batida } from './motion/musica.mjs';
 const PASTA = path.join(PASTA_DADOS, 'motion');
 const MOTOR = path.join(RAIZ, 'server', 'motion');
 const PASTA_SONS = path.join(RAIZ, 'sons');
-const PY = path.join(RAIZ, 'py', '.venv', 'Scripts', 'python.exe');
+const PY = PY_STUDIO;
 const ID_OK = /^[a-z0-9]{6,16}$/;
 const FPS = 30;
 
