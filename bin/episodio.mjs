@@ -6,7 +6,9 @@
 //   node bin/episodio.mjs acabamento <projeto> "<título linha 1|linha 2>" <frase da virada (1 = primeira)>
 //   node bin/episodio.mjs legenda    <projeto>                 (só põe a legenda na altura segura atual)
 //   node bin/episodio.mjs exportar   <projeto> [destino.mp4]
+//   node bin/episodio.mjs capa       <projeto> "<título linha 1|linha 2>" <segundo do quadro> <nº do episódio> [destino.png]
 //   node bin/episodio.mjs tudo       <projeto> <mídia> "<título>" <virada> [destino.mp4]
+//                                    (com CAPA_SEG=<segundo> e EP=<nº> no ambiente, gera também a capa ao lado do MP4)
 //
 // O ShortsStudio precisa estar aberto (npm start). A montagem e a exportação rodam no Chromium do
 // Playwright, com o mesmo montar.js e o mesmo exportador da tela, então o resultado é igual ao manual.
@@ -24,9 +26,12 @@ const B = `${URL_APP}/api`;
 // Identidade sonora e visual da série (a mesma dos episódios 1 a 3 de "Por Dentro da Tecnologia").
 const SERIE = {
   musica: { tom: 'animado', volume: 0.13 },
-  efeitos: { abertura: ['boom-cinematico', 0.45], corte: ['whoosh-rapido', 0.3], subida: ['riser', 0.28], virada: ['glitch', 0.5], cta: ['swoosh-agudo', 0.4] },
+  efeitos: { abertura: ['boom-cinematico', 0.45], corte: ['whoosh-rapido', 0.3], subida: ['riser', 0.22], virada: ['brilho', 0.35], cta: ['swoosh-agudo', 0.4] },
   titulo: { fonte: 'Anton', tamanho: 118, cor: '#ffffff', fundo: '#ff6a00', y: -600, rot: -2, ateSeg: 4.2 },
   legenda: { posicao: 'baixo', modelo: 'karaoke' },
+  // Capa: quadro do episódio (sem legenda) + o mesmo título do gancho + selo com o nome e o número.
+  // Tudo que importa fica entre y=300 e y=1620, dentro do recorte 3:4 que a grade do perfil do TikTok mostra.
+  capa: { nome: 'POR DENTRO DA TECNOLOGIA', laranja: '#ff6a00', ciano: '#3ff3ff', fundo: '#0b2230' },
 };
 
 const api = async (u, corpo, metodo) => {
@@ -141,6 +146,53 @@ async function exportar(id, destino) {
   return arq;
 }
 
+// Capa 1080x1920 no padrão da série. O quadro vem do vídeo das cenas (sem legenda nem título queimados).
+async function capa(id, titulo, segundo, numero, destino, { zoom = Number(process.env.CAPA_ZOOM) || 1.06, desloc = Number(process.env.CAPA_DESLOC) || 240 } = {}) {
+  const p = await api(`/projetos/${id}`);
+  const idCenas = p.trilhas.find((t) => t.nome === 'Cenas')?.clipes[0]?.midia;
+  const m = p.midia.find((x) => x.id === idCenas);
+  if (!m) throw new Error('O projeto não tem o vídeo das cenas na trilha "Cenas" (rode montar antes).');
+  const quadro = path.join(os.tmpdir(), `capa-${id}.png`);
+  const { rodar } = await import('../server/util.mjs');
+  await rodar(process.env.SHORTS_FFMPEG || 'ffmpeg', ['-y', '-v', 'error', '-ss', String(Number(segundo) || 0), '-i', path.join(RAIZ, 'projetos', id, 'midia', m.arquivo), '-frames:v', '1', quadro]);
+  const img = 'data:image/png;base64,' + (await fs.readFile(quadro)).toString('base64');
+  await fs.rm(quadro, { force: true });
+  const C = SERIE.capa;
+  const [l1, l2 = ''] = titulo.toUpperCase().split('|');
+  const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const fonte = async (f) => 'data:font/woff2;base64,' + (await fs.readFile(path.join(RAIZ, 'web', 'fonts', f))).toString('base64');
+  const html = `<!doctype html><meta charset="utf-8"><style>
+    @font-face { font-family: Anton; src: url(${await fonte('anton.woff2')}); }
+    @font-face { font-family: Montserrat; src: url(${await fonte('montserrat.woff2')}); font-weight: 100 900; }
+    html, body { margin: 0; }
+    #c { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: ${C.fundo}; }
+    #c > img.fundo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(40px) brightness(.7); transform: scale(1.3); }
+    #c > img.quadro { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: translateY(${desloc}px) scale(${zoom}); }
+    .sombra { position: absolute; inset: 0; background:
+      linear-gradient(180deg, rgba(5,18,26,.92) 0%, rgba(5,18,26,.55) 30%, rgba(5,18,26,0) 44%),
+      linear-gradient(0deg, rgba(5,18,26,.9) 0%, rgba(5,18,26,.35) 20%, rgba(5,18,26,0) 32%),
+      radial-gradient(ellipse at 50% 55%, rgba(0,0,0,0) 55%, rgba(0,0,0,.45) 100%); }
+    .titulo { position: absolute; top: 330px; left: 50px; right: 50px; text-align: center; font-family: Anton; line-height: 1.02; letter-spacing: 1px; }
+    .l1 { font-size: 150px; color: #fff; text-shadow: 0 8px 0 rgba(0,0,0,.55), 0 0 30px rgba(0,0,0,.6); }
+    .l2 { margin-top: 18px; }
+    .l2 span { display: inline-block; font-size: 138px; color: #fff; background: ${C.laranja}; padding: 6px 34px 14px; border-radius: 18px; transform: rotate(-2deg); box-shadow: 0 14px 0 rgba(0,0,0,.35), 0 0 60px rgba(255,106,0,.45); }
+    .selo { position: absolute; left: 50%; top: 1500px; transform: translateX(-50%); display: flex; align-items: center; gap: 22px; padding: 14px 34px 14px 16px; border-radius: 999px; border: 4px solid ${C.ciano}; background: rgba(5,18,26,.78); box-shadow: 0 0 34px rgba(63,243,255,.55), inset 0 0 18px rgba(63,243,255,.25); white-space: nowrap; }
+    .num { font-family: Anton; font-size: 64px; line-height: 1; color: ${C.fundo}; background: ${C.ciano}; border-radius: 999px; min-width: 92px; height: 92px; display: grid; place-items: center; padding: 0 10px; box-sizing: border-box; }
+    .nome { font-family: Montserrat; font-weight: 900; font-size: 40px; letter-spacing: 3px; color: #fff; }
+  </style><div id="c"><img class="fundo" src="${img}"><img class="quadro" src="${img}"><div class="sombra"></div>
+    <div class="titulo"><div class="l1">${esc(l1)}</div>${l2 ? `<div class="l2"><span>${esc(l2)}</span></div>` : ''}</div>
+    <div class="selo"><div class="num">#${esc(String(numero || ''))}</div><div class="nome">${esc(C.nome)}</div></div></div>`;
+  const alvo = path.resolve(destino || path.join(RAIZ, 'projetos', id, 'exportado', 'capa.png'));
+  await fs.mkdir(path.dirname(alvo), { recursive: true });
+  await comNavegador(async (pg) => {
+    await pg.setViewportSize({ width: 1080, height: 1920 });
+    await pg.setContent(html, { waitUntil: 'networkidle' });
+    await pg.evaluate(() => document.fonts.ready);
+    await pg.locator('#c').screenshot({ path: alvo });
+  });
+  return alvo;
+}
+
 const [cmd, id, ...resto] = process.argv.slice(2);
 const uso = () => { console.error('Uso: node bin/episodio.mjs montar|acabamento|legenda|exportar|tudo <projeto> ... (veja o topo do arquivo)'); process.exit(2); };
 if (!id) uso();
@@ -154,6 +206,9 @@ try {
     const [midia, titulo, virada, destino] = resto;
     console.log('montado:', await montar(id, midia));
     console.log('acabamento:', await acabamento(id, titulo, virada));
-    console.log('exportado:', await exportar(id, destino));
-  } else uso();
+    const mp4 = await exportar(id, destino);
+    console.log('exportado:', mp4);
+    if (process.env.CAPA_SEG) console.log('capa:', await capa(id, titulo, process.env.CAPA_SEG, process.env.EP, mp4.replace(/\.mp4$/i, '') + '-capa.png'));
+  } else if (cmd === 'capa') console.log('capa:', await capa(id, resto[0], resto[1], resto[2], resto[3]));
+  else uso();
 } catch (e) { console.error('Erro:', e.message); process.exit(1); }

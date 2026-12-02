@@ -32,20 +32,34 @@ Esta pasta guarda o que define a série e não pode se perder quando o ambiente 
    O comando faz o seguinte:
    - monta a linha do tempo com a legenda karaokê na altura segura;
    - compõe a trilha eletrônica na batida dos cortes, com volume em 0,13;
-   - põe os efeitos: boom na abertura, whoosh em cada corte, riser e glitch na virada, swoosh no CTA;
+   - põe os efeitos: boom na abertura, whoosh em cada corte, riser e brilho na virada, swoosh no CTA;
    - põe o título laranja no topo até ~4 s;
    - exporta em alta qualidade.
 
-   Os subcomandos `montar`, `acabamento`, `legenda` e `exportar` rodam cada etapa separada.
-5. **Conferência.** Antes de postar, veja os quadros de cada cena com a área segura do TikTok ligada no editor. O áudio deve ficar perto de −19 dB de média, com pico abaixo de −1 dB.
+   Com `CAPA_SEG=<segundo> EP=<nº>` antes do comando, ele também gera a capa (`saida-capa.png`). Os subcomandos `montar`, `acabamento`, `legenda`, `exportar` e `capa` rodam cada etapa separada.
+
+   Não use o glitch na virada. O ruído dele, somado ao prato da trilha e ao fim do riser numa pausa da fala, soava como um estouro ou uma falha (ep. 2, 15 s).
+5. **Capa.**
+
+   ```bash
+   node bin/episodio.mjs capa <projeto> "<TÍTULO L1|L2>" <segundo> <nº> capa.png
+   ```
+
+   A capa é feita assim:
+   - **Quadro:** um quadro do vídeo das cenas, sem legenda, levemente afastado e com o próprio quadro desfocado de fundo.
+   - **Título:** o mesmo título do gancho. A linha 1 sai em branco; a linha 2 sai na tarja laranja.
+   - **Selo:** ciano neon, com o número e o nome da série.
+
+   Tudo fica entre y=300 e y=1620, dentro do recorte 3:4 que a grade do perfil do TikTok mostra. Escolha um quadro de raio-x ou de revelação, com o assunto no centro.
+6. **Conferência.** Antes de postar, veja os quadros de cada cena com a área segura do TikTok ligada no editor. O áudio deve ficar perto de −19 dB de média, com pico abaixo de −1 dB.
 
 ## Episódios
 
-| # | Tema | Projeto | Título | Virada |
-|---|---|---|---|---|
-| 1 | O cartão por aproximação não tem bateria | `39dd4909fe` | SEU CARTÃO NÃO\|TEM BATERIA | 7 |
-| 2 | A caixa-preta é laranja | `954baf7a0b` | A CAIXA-PRETA\|NÃO É PRETA | 5 |
-| 3 | Sem Einstein, o GPS erraria 11 km por dia | `862acb77e5` | SEM EINSTEIN\|SEU GPS ERRARIA | 6 |
+| # | Tema | Projeto | Título | Virada | Quadro da capa |
+|---|---|---|---|---|---|
+| 1 | O cartão por aproximação não tem bateria | `39dd4909fe` | SEU CARTÃO NÃO\|TEM BATERIA | 7 | 16 s |
+| 2 | A caixa-preta é laranja | `954baf7a0b` | A CAIXA-PRETA\|NÃO É PRETA | 5 | 22 s |
+| 3 | Sem Einstein, o GPS erraria 11 km por dia | `862acb77e5` | SEM EINSTEIN\|SEU GPS ERRARIA | 6 | 7,5 s |
 
 Próximos da lista:
 - o peso que faz o celular vibrar;
