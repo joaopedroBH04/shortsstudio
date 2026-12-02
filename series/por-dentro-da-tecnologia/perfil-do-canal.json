@@ -1,0 +1,21 @@
+{
+  "id": "305c83aa87",
+  "nome": "Por Dentro da Tecnologia",
+  "descricao": "Objetos de tecnologia do dia a dia abertos em 3D animado: o objeto fica transparente e mostra como funciona por dentro.",
+  "publico": "Brasileiros de 13 a 40 anos, curiosos, que usam celular, cartão e internet todo dia mas nunca viram o que tem dentro.",
+  "nicho": "Como funciona por dentro: tecnologia do cotidiano (celular, cartão, internet, GPS, avião, eletrodomésticos).",
+  "idioma": "pt-BR",
+  "tom": "Direto, empolgado e claro, como um amigo que acabou de descobrir algo incrível. Frases curtas. Nada de enrolação nem de 'olá, pessoal'.",
+  "objetivo": "Fazer a pessoa dizer 'nossa, eu não sabia' nos primeiros 2 segundos e mandar o vídeo para alguém.",
+  "restricoes": "Nada de política, urna eletrônica, golpe ou conselho financeiro. Nada de marcas ou logotipos. Só fatos conferidos; se não tiver certeza de um número, não use o número. Não passar de 95 palavras.",
+  "cta": "Qual objeto eu abro no próximo vídeo? Comenta.",
+  "pilares": "1) objeto do dia a dia por dentro; 2) mito derrubado; 3) engenharia que parece impossível",
+  "frequencia": "1 por dia",
+  "duracao": "30 a 40 s",
+  "formatos": "Short vertical 9:16",
+  "paleta": "Azul-petróleo escuro de fundo, ciano neon do raio-x, laranja de destaque",
+  "fraseDeEstilo": "Modo raio-x: o objeto aparece em 3D cartoon com cores fortes e, no momento da explicação, fica translúcido com contorno ciano neon, mostrando as peças internas; peças se separam em vista explodida; setas e brilhos mostram o caminho da energia ou do sinal. Fundo azul-petróleo escuro com grade sutil, laranja como cor de destaque.",
+  "voz": "edge:pt-BR-AntonioNeural",
+  "legenda": "karaoke",
+  "tipo": "curiosidade"
+}
