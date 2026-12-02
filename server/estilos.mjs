@@ -217,7 +217,7 @@ export function pedidoAgente({ estilo, projeto, frases, duracao, extra, instruca
     `- Um arquivo saida.mp4 NESTA pasta, ${projeto.largura}x${projeto.altura}, ${projeto.fps} fps, H.264 yuv420p, com exatamente ${duracao.toFixed(2)} s.`,
     '- SEM legenda e SEM áudio: a legenda, a narração e a música entram depois no editor do ShortsStudio.',
     '- Uma cena por frase, começando no "inicio" da frase em tempos.json. Câmera sempre em movimento.',
-    '- Deixe o terço inferior livre de elementos importantes (a legenda fica ali) e nada importante nos 12% da direita (botões do Shorts).',
+    '- Zona segura (1080x1920): o assunto principal e todo texto ou número importante ficam entre y=170 e y=1130 px. De y=1150 para baixo fica a legenda (centro por volta de 65% da altura) e a interface do app (@, descrição, botões): ali só fundo, chão ou o rodapé de objetos que já estão inteiros acima. Nada importante nos 12% da direita (botões curtir/comentar). Confira nos quadros de conferência que nenhum objeto desce para essa faixa durante os movimentos de câmera.',
     '- Nada de marcas, logotipos ou personagens de ficção de terceiros (desenhos, games, filmes). Fotos e documentos REAIS de acervo (domínio público, CC0, CC BY/BY-SA: Wikimedia Commons, Library of Congress, acervos de museu) são permitidos e devem ser usados quando o estilo ou a referência pedir fotos: anote fonte e licença de cada um em SOURCES.md. Sem foto de gente famosa viva com direito de imagem.',
     '- Antes de terminar, extraia 6 quadros de saida.mp4 com o ffmpeg para a pasta conferencia/ e olhe cada um; corrija o que estiver errado.',
     '- Ao final escreva relatorio.md (curto): o que foi feito, o que foi conferido e o que ficou fraco.',

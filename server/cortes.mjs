@@ -435,7 +435,7 @@ async function montarCorte({ corte, fonte, palavras, mantidos, trilhaRosto, lote
     const total = t;
     const ws = palavrasRemapeadas(palavras, pedacos, corte.inicio, corte.fim).filter((w) => w.s < total);
     for (const w of ws) w.e = Math.min(w.e, arred(total));
-    trilhaDo(p, 'legenda').clipes.push(clipeLegenda(ws, total, legenda, W, legenda === 'uma' ? 0 : Math.round(0.24 * H)));
+    trilhaDo(p, 'legenda').clipes.push(clipeLegenda(ws, total, legenda, W, legenda === 'uma' ? 0 : Math.round(0.15 * H))); // mesma altura de ALTURA_LEGENDA em web/montar.js
     if (gancho && corte.gancho) {
       trilhaDo(p, 'texto').clipes.push({
         id: novoClipId(), tipo: 'texto', inicio: 0, duracao: arred(Math.min(2.5, total)), x: 0, y: Math.round(-0.3 * H), escala: 1, rot: 0, opacidade: 1,

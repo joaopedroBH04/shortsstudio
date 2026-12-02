@@ -243,7 +243,7 @@ function escreverRoteiro(id, { provedor, modelo, semIA } = {}) {
 
 // ---------------------------------------------------------------- render
 let _pw = null;
-async function playwright() {
+export async function playwright() {
   if (_pw) return _pw;
   const cands = [path.join(path.dirname(process.execPath), 'node_modules', 'playwright'), process.env.APPDATA && path.join(process.env.APPDATA, 'npm', 'node_modules', 'playwright'), path.join(path.dirname(process.execPath), '..', 'lib', 'node_modules', 'playwright'), path.join(RAIZ, 'node_modules', 'playwright')].filter(Boolean);
   for (const c of cands) { try { await fsp.access(path.join(c, 'package.json')); _pw = c; return c; } catch { /* próximo */ } }

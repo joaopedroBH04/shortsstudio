@@ -13,6 +13,10 @@ const trilha = (tipo, nome) => ({ id: novoId(), tipo, nome, clipes: [] });
  * opcoes.fundo: { cor, cor2 } para o modo sem imagens. opcoes.legenda: { porVez, fonte, tamanho, posicao: 'baixo'|'meio' }.
  * opcoes.musica: id de mídia de áudio (opcional).
  */
+// Legenda "baixo": centro a ~65% da altura. Mais abaixo, o @, a descrição do post e a barra de som
+// do TikTok/Shorts/Reels cobrem o texto (cerca dos 20% de baixo da tela).
+export const ALTURA_LEGENDA = 0.15;
+
 export function montar(projeto, opcoes = {}) {
   const nar = projeto.narracao;
   const midiaNar = nar && projeto.midia.find((m) => m.id === nar.midia);
@@ -31,7 +35,7 @@ export function montar(projeto, opcoes = {}) {
   const palavras = nar.palavras.map((w) => ({ w: w.w, s: w.s, e: w.e }));
   for (const f of nar.frases) if (f.sistema) for (let i = f.de; i <= f.ate && i < palavras.length; i++) palavras[i].cor = '#5ee6ff';
   tLeg.clipes.push({
-    id: novoId(), tipo: 'legenda', inicio: 0, duracao: total, x: 0, y: leg.posicao === 'meio' ? 0 : Math.round(H * 0.24), escala: 1, rot: 0, opacidade: 1,
+    id: novoId(), tipo: 'legenda', inicio: 0, duracao: total, x: 0, y: leg.posicao === 'meio' ? 0 : Math.round(H * ALTURA_LEGENDA), escala: 1, rot: 0, opacidade: 1,
     texto: { fonte: leg.fonte, tamanho: leg.tamanho, cor: '#ffffff', contorno: Math.round(leg.tamanho * 0.1), corContorno: '#000000', caixaAlta: true, sombra: 0 },
     legenda: { palavras, porVez: leg.porVez, corDestaque: '#ffd60a', destaques: (opcoes.destaques || []).filter(Boolean) },
   });

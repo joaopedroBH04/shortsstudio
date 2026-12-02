@@ -6,6 +6,7 @@ import { TRANSICOES } from './compositor.js';
 import { MODELOS_LEGENDA, aplicarModeloLegenda } from './modelos.js';
 import { aplicarMovimento } from './props.js';
 import { novoClip } from './editor.js';
+import { ALTURA_LEGENDA } from '../montar.js';
 
 const limpa = (c) => JSON.parse(JSON.stringify(c, (k, v) => (k.startsWith('_') ? undefined : v)));
 const vel = (c) => c.velocidade || 1;
@@ -109,7 +110,7 @@ export async function legendarFala(ed, modelo = 'classico') {
   const r = await tarefa('/gerar/legenda', { projeto: ed.projeto.id, midia: m.id });
   const palavras = r.palavras.map((w) => ({ w: w.w, s: (w.s - (c.corte || 0)) / vel(c), e: (w.e - (c.corte || 0)) / vel(c) })).filter((w) => w.e > 0 && w.s < c.duracao);
   if (!palavras.length) throw new Error('Não achei fala nesse áudio.');
-  const clip = novoClip('legenda', { inicio: c.inicio, duracao: c.duracao, y: Math.round(ed.projeto.altura * 0.24), legenda: { palavras, porVez: 2, corDestaque: '#ffd60a', destaques: [] } });
+  const clip = novoClip('legenda', { inicio: c.inicio, duracao: c.duracao, y: Math.round(ed.projeto.altura * ALTURA_LEGENDA), legenda: { palavras, porVez: 2, corDestaque: '#ffd60a', destaques: [] } });
   aplicarModeloLegenda(clip, modelo, ed.projeto.largura);
   ed.adicionarClip(clip);
   return palavras.length;
@@ -163,7 +164,7 @@ export async function aplicarOperacoes(ed, operacoes) {
         case 'legenda_modelo': {
           const m = MODELOS_LEGENDA.find((x) => x.id === op.modelo); const l = legendas(ed.projeto);
           if (!m || !l.length) { feito.push('Sem legenda (ou modelo desconhecido) para trocar o estilo.'); break; }
-          ed.mudar(() => { for (const c of l) { aplicarModeloLegenda(c, m.id, W); if (op.posicao) c.y = op.posicao === 'meio' ? 0 : op.posicao === 'topo' ? -Math.round(H * 0.3) : Math.round(H * 0.24); } });
+          ed.mudar(() => { for (const c of l) { aplicarModeloLegenda(c, m.id, W); if (op.posicao) c.y = op.posicao === 'meio' ? 0 : op.posicao === 'topo' ? -Math.round(H * 0.3) : Math.round(H * ALTURA_LEGENDA); } });
           feito.push(`Legenda no modelo "${m.nome}".`); break;
         }
         case 'legenda_destaques': { const l = legendas(ed.projeto); ed.mudar(() => { for (const c of l) c.legenda.destaques = [...new Set([...(c.legenda.destaques || []), ...(op.palavras || [])])]; }); feito.push(`${(op.palavras || []).length} palavra(s) em destaque.`); break; }
