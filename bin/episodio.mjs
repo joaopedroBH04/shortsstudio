@@ -30,8 +30,8 @@ const SERIE = {
   titulo: { fonte: 'Anton', tamanho: 118, cor: '#ffffff', fundo: '#ff6a00', y: -600, rot: -2, ateSeg: 4.2 },
   legenda: { posicao: 'baixo', modelo: 'karaoke' },
   // Capa: quadro do episódio (sem legenda) + o mesmo título do gancho + selo com o nome e o número.
-  // Tudo que importa fica entre y=300 e y=1620, dentro do recorte 3:4 que a grade do perfil do TikTok mostra.
-  capa: { nome: 'POR DENTRO DA TECNOLOGIA', laranja: '#ff6a00', ciano: '#3ff3ff', fundo: '#0b2230' },
+  // Tudo que importa fica entre y=300 e y=1490: dentro do recorte 3:4 da grade do TikTok e acima do contador de visualizações que ela põe embaixo à esquerda.
+  capa: { nome: 'RAIO-X TECH', laranja: '#ff6a00', ciano: '#3ff3ff', fundo: '#0b2230' },
 };
 
 const api = async (u, corpo, metodo) => {
@@ -176,7 +176,7 @@ async function capa(id, titulo, segundo, numero, destino, { zoom = Number(proces
     .l1 { font-size: 150px; color: #fff; text-shadow: 0 8px 0 rgba(0,0,0,.55), 0 0 30px rgba(0,0,0,.6); }
     .l2 { margin-top: 18px; }
     .l2 span { display: inline-block; font-size: 138px; color: #fff; background: ${C.laranja}; padding: 6px 34px 14px; border-radius: 18px; transform: rotate(-2deg); box-shadow: 0 14px 0 rgba(0,0,0,.35), 0 0 60px rgba(255,106,0,.45); }
-    .selo { position: absolute; left: 50%; top: 1500px; transform: translateX(-50%); display: flex; align-items: center; gap: 22px; padding: 14px 34px 14px 16px; border-radius: 999px; border: 4px solid ${C.ciano}; background: rgba(5,18,26,.78); box-shadow: 0 0 34px rgba(63,243,255,.55), inset 0 0 18px rgba(63,243,255,.25); white-space: nowrap; }
+    .selo { position: absolute; left: 50%; top: 1370px; transform: translateX(-50%); display: flex; align-items: center; gap: 22px; padding: 14px 34px 14px 16px; border-radius: 999px; border: 4px solid ${C.ciano}; background: rgba(5,18,26,.78); box-shadow: 0 0 34px rgba(63,243,255,.55), inset 0 0 18px rgba(63,243,255,.25); white-space: nowrap; }
     .num { font-family: Anton; font-size: 64px; line-height: 1; color: ${C.fundo}; background: ${C.ciano}; border-radius: 999px; min-width: 92px; height: 92px; display: grid; place-items: center; padding: 0 10px; box-sizing: border-box; }
     .nome { font-family: Montserrat; font-weight: 900; font-size: 40px; letter-spacing: 3px; color: #fff; }
   </style><div id="c"><img class="fundo" src="${img}"><img class="quadro" src="${img}"><div class="sombra"></div>
