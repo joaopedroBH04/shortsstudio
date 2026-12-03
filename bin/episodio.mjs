@@ -5,6 +5,7 @@
 //   node bin/episodio.mjs montar     <projeto> <mídia das cenas>
 //   node bin/episodio.mjs acabamento <projeto> "<título linha 1|linha 2>" <frase da virada (1 = primeira)>
 //   node bin/episodio.mjs legenda    <projeto>                 (só põe a legenda na altura segura atual)
+//   node bin/episodio.mjs abertura   <projeto> <segundo em que a ação começa>   (acelera um começo parado)
 //   node bin/episodio.mjs exportar   <projeto> [destino.mp4]
 //   node bin/episodio.mjs capa       <projeto> "<título linha 1|linha 2>" <segundo do quadro> <nº do episódio> [destino.png]
 //   node bin/episodio.mjs tudo       <projeto> <mídia> "<título>" <virada> [destino.mp4]
@@ -111,6 +112,32 @@ async function acabamento(id, titulo, viradaN) {
   return `trilha + ${tFx.clipes.length} efeitos + título "${titulo}"`;
 }
 
+// Abertura mais rápida para um vídeo de cenas que começa parado: o trecho parado (0 → acao) passa em
+// velocidade 2x com um zoom de impacto desde o quadro 0, e o resto da 1ª cena estica levemente para que
+// a 2ª cena continue começando junto com a 2ª frase (o resto do vídeo fica intacto e sincronizado).
+async function abertura(id, acaoStr) {
+  const acao = Number(acaoStr);
+  const p = await api(`/projetos/${id}`);
+  const tCenas = p.trilhas.find((t) => t.nome === 'Cenas');
+  const orig = tCenas?.clipes.find((c) => c.inicio === 0) || tCenas?.clipes[0];
+  if (!orig) throw new Error('Sem vídeo de cenas na trilha "Cenas".');
+  if (tCenas.clipes.length > 1) throw new Error('A abertura já foi ajustada (a trilha "Cenas" tem mais de um clipe).');
+  const corte1 = p.narracao.frases[1]?.inicio;
+  if (!(acao > 0) || !(corte1 > acao)) throw new Error(`O início da ação (${acao}) precisa vir antes da 2ª frase (${corte1}).`);
+  const vel1 = 2, fim1 = acao / vel1;
+  const vel2 = (corte1 - acao) / (corte1 - fim1);
+  if (vel2 < 0.5) throw new Error(`O resto da 1ª cena ficaria lento demais (${vel2.toFixed(2)}x). Use um início de ação menor.`);
+  const base = { ...orig, kf: undefined };
+  const a = { ...base, id: nid(), inicio: 0, duracao: fim1, corte: 0, velocidade: vel1,
+    kf: { escala: [{ t: 0, v: 1.32, e: 'linear' }, { t: fim1, v: 1, e: 'sai' }], rot: [{ t: 0, v: -3, e: 'linear' }, { t: fim1, v: 0, e: 'sai' }] } };
+  const b = { ...base, id: nid(), inicio: fim1, duracao: corte1 - fim1, corte: acao, velocidade: vel2 };
+  const c = { ...base, id: nid(), inicio: corte1, duracao: orig.duracao - corte1, corte: corte1, velocidade: 1 };
+  for (const x of [a, b, c]) if (!x.kf) delete x.kf;
+  tCenas.clipes = [a, b, c];
+  await api(`/projetos/${id}`, p, 'PUT');
+  return `parado 0–${acao}s em ${vel1}x com zoom de impacto; resto da 1ª cena em ${vel2.toFixed(2)}x; 2ª cena segue em ${corte1}s`;
+}
+
 // Leva a legenda de um projeto antigo para a altura segura usada hoje pelo montar.js.
 async function legenda(id) {
   // montar.js é código da tela (importa módulos do navegador): lemos só a constante.
@@ -201,6 +228,7 @@ try {
   if (cmd === 'montar') console.log('montado:', await montar(id, resto[0]));
   else if (cmd === 'acabamento') console.log('acabamento:', await acabamento(id, resto[0], resto[1]));
   else if (cmd === 'legenda') console.log('legenda:', await legenda(id));
+  else if (cmd === 'abertura') console.log('abertura:', await abertura(id, resto[0]));
   else if (cmd === 'exportar') console.log('exportado:', await exportar(id, resto[0]));
   else if (cmd === 'tudo') {
     const [midia, titulo, virada, destino] = resto;

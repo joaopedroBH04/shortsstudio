@@ -51,6 +51,12 @@ Esta pasta guarda o que define a série e não pode se perder quando o ambiente 
    - **Selo:** ciano neon, com o número e o nome da série.
 
    Tudo fica entre y=300 e y=1620, dentro do recorte 3:4 que a grade do perfil do TikTok mostra. Escolha um quadro de raio-x ou de revelação, com o assunto no centro.
+   **Primeiro segundo.** No ep. 1, metade das pessoas saiu antes de 1,5 s, porque a animação ficava parada até ~1,6 s. Por isso, o pedido ao agente agora exige ação desde o quadro 0. Se um vídeo já renderizado começar parado, rode `node bin/episodio.mjs abertura <projeto> <segundo em que a ação começa>` antes de exportar. O comando faz o seguinte:
+   - passa o trecho parado em 2x;
+   - aplica um zoom de impacto;
+   - estica de leve o resto da 1ª cena, para não perder a sincronia com a narração.
+
+   O gancho também precisa contradizer o que a pessoa acha ou abrir uma pergunta. "Seu cartão não tem bateria" soa óbvio. "A caixa-preta não é preta" contradiz.
 6. **Conferência.** Antes de postar, veja os quadros de cada cena com a área segura do TikTok ligada no editor. O áudio deve ficar perto de −19 dB de média, com pico abaixo de −1 dB.
 
 ## Episódios
