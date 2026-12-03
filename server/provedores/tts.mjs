@@ -10,7 +10,7 @@ const ENV_PY = { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1' };
 
 async function pythonStudio() {
   if (!(await existe(PADRAO.pyStudio))) {
-    throw new Error(`Ambiente Python do ShortsStudio não encontrado (${PADRAO.pyStudio}). Recrie com: uv venv --python 3.12 py\\.venv  e  uv pip install --python py\\.venv\\Scripts\\python.exe edge-tts piper-tts`);
+    throw new Error(`Ambiente Python do ShortsStudio não encontrado (${PADRAO.pyStudio}). Recrie com: uv venv --python 3.12 py/.venv  e  uv pip install --python py/.venv edge-tts piper-tts faster-whisper`);
   }
   return PADRAO.pyStudio;
 }

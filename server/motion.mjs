@@ -26,7 +26,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
-import { PASTA_DADOS, RAIZ, novoId, nomeSeguro, rodar, RESPONDIDO } from './util.mjs';
+import { PASTA_DADOS, PY_STUDIO, RAIZ, novoId, nomeSeguro, rodar, RESPONDIDO } from './util.mjs';
 import * as projetos from './projetos.mjs';
 import { criarTarefa, provedores, cfgDe } from './gerar.mjs';
 import { compor, batida } from './motion/musica.mjs';
@@ -34,7 +34,7 @@ import { compor, batida } from './motion/musica.mjs';
 const PASTA = path.join(PASTA_DADOS, 'motion');
 const MOTOR = path.join(RAIZ, 'server', 'motion');
 const PASTA_SONS = path.join(RAIZ, 'sons');
-const PY = path.join(RAIZ, 'py', '.venv', 'Scripts', 'python.exe');
+const PY = PY_STUDIO;
 const ID_OK = /^[a-z0-9]{6,16}$/;
 const FPS = 30;
 
@@ -243,9 +243,9 @@ function escreverRoteiro(id, { provedor, modelo, semIA } = {}) {
 
 // ---------------------------------------------------------------- render
 let _pw = null;
-async function playwright() {
+export async function playwright() {
   if (_pw) return _pw;
-  const cands = [path.join(path.dirname(process.execPath), 'node_modules', 'playwright'), process.env.APPDATA && path.join(process.env.APPDATA, 'npm', 'node_modules', 'playwright'), path.join(RAIZ, 'node_modules', 'playwright')].filter(Boolean);
+  const cands = [path.join(path.dirname(process.execPath), 'node_modules', 'playwright'), process.env.APPDATA && path.join(process.env.APPDATA, 'npm', 'node_modules', 'playwright'), path.join(path.dirname(process.execPath), '..', 'lib', 'node_modules', 'playwright'), path.join(RAIZ, 'node_modules', 'playwright')].filter(Boolean);
   for (const c of cands) { try { await fsp.access(path.join(c, 'package.json')); _pw = c; return c; } catch { /* próximo */ } }
   const r = await rodar(process.platform === 'win32' ? 'npm.cmd' : 'npm', ['root', '-g'], { limiteMs: 20000 }).catch(() => null);
   const g = r?.saida?.trim(); if (g) { const c = path.join(g, 'playwright'); try { await fsp.access(c); _pw = c; return c; } catch { /* sem playwright */ } }

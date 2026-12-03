@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
-import { rodar } from './util.mjs';
+import { PY_VOZ, rodar } from './util.mjs';
 
 const existe = async (p) => { try { await fs.access(p); return true; } catch { return false; } };
 const PASTA_SKILLS = path.join(os.homedir(), '.claude', 'skills');
@@ -76,7 +76,8 @@ const REQUISITOS = {
     porque: 'A skill desenha as cenas numa página e tira os quadros com um navegador invisível.',
     passos: ['Abra um terminal (PowerShell).', 'Rode: npm.cmd install -g playwright', 'Depois rode: npx.cmd playwright install chromium', AVISO_PS, 'Clique em Verificar.'],
     conferir: async () => {
-      const locais = [path.join(PASTA_NODE, 'node_modules', 'playwright'), path.join(process.env.APPDATA || '', 'npm', 'node_modules', 'playwright')];
+      // Windows: <node>\node_modules ou %APPDATA%\npm; Linux e Mac: <prefixo>/lib/node_modules (npm install -g).
+      const locais = [path.join(PASTA_NODE, 'node_modules', 'playwright'), path.join(process.env.APPDATA || '', 'npm', 'node_modules', 'playwright'), path.join(PASTA_NODE, '..', 'lib', 'node_modules', 'playwright')];
       for (const l of locais) if (await existe(path.join(l, 'package.json'))) return { ok: true, detalhe: 'Instalado em ' + l };
       return { ok: false, detalhe: 'Não achei o Playwright instalado de forma global.' };
     },
@@ -85,7 +86,7 @@ const REQUISITOS = {
     nome: 'Python com as bibliotecas de áudio e imagem',
     porque: 'Alguns scripts das skills (tempos, medições, conferência de quadros) são em Python.',
     passos: ['Este computador usa o Python do projeto ShortsAnimados.', 'Confira se a pasta F:\\pure\\ShortsAnimados\\tts\\.venv existe.', 'Se você apagou essa pasta, peça ao Claude para recriar o ambiente de voz.'],
-    conferir: async () => { const py = process.env.SHORTS_PY_KOKORO || 'F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe'; return (await existe(py)) ? { ok: true, detalhe: py } : { ok: false, detalhe: 'Não achei ' + py }; },
+    conferir: async () => { const py = PY_VOZ; return (await existe(py)) ? { ok: true, detalhe: py } : { ok: false, detalhe: 'Não achei ' + py }; },
   },
   remotionBase: {
     nome: 'Projeto de referência dos bonecos 2D',
@@ -147,8 +148,7 @@ const REQUISITOS = {
 };
 
 // ---------------------------------------------------------------- ferramentas citadas nas referências (curtas do Clacky)
-const PY_VOZ = () => process.env.SHORTS_PY_KOKORO || 'F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe';
-const SITE_PY = () => path.join(path.dirname(path.dirname(PY_VOZ())), 'Lib', 'site-packages');
+const SITE_PY = () => path.join(path.dirname(path.dirname(PY_VOZ)), 'Lib', 'site-packages');
 Object.assign(REQUISITOS, {
   mpfb: {
     nome: 'MPFB (complemento de personagens do Blender)',
@@ -175,7 +175,7 @@ Object.assign(REQUISITOS, {
   whisper: {
     nome: 'Whisper (tempo de cada palavra)',
     porque: 'Mede o tempo de cada palavra da narração para a legenda e os cortes baterem com a voz.',
-    passos: ['O ShortsStudio usa o faster-whisper do ambiente de voz de F:\\pure\\ShortsAnimados\\tts\\.venv.', `Se faltar, rode: "${PY_VOZ()}" -m pip install faster-whisper`, 'Clique em Verificar.'],
+    passos: ['O ShortsStudio usa o faster-whisper do ambiente de voz de F:\\pure\\ShortsAnimados\\tts\\.venv.', `Se faltar, rode: "${PY_VOZ}" -m pip install faster-whisper`, 'Clique em Verificar.'],
     conferir: async () => { for (const n of ['faster_whisper', 'whisper']) { const p = path.join(SITE_PY(), n); if (await existe(p)) return { ok: true, detalhe: p }; } return { ok: false, detalhe: 'Não achei faster_whisper em ' + SITE_PY() }; },
   },
 });
@@ -185,7 +185,7 @@ function requisitoPyPkg(mod) {
   return {
     nome: `Pacote Python "${mod}"`, opcional: true,
     porque: 'Usado por uma parte do estilo. Se faltar, o Claude Code pode instalar durante o trabalho.',
-    passos: [`Abra um terminal (PowerShell) e rode: "${PY_VOZ()}" -m pip install ${mod === 'cv2' ? 'opencv-python' : mod}`, 'Clique em Verificar.'],
+    passos: [`Abra um terminal (PowerShell) e rode: "${PY_VOZ}" -m pip install ${mod === 'cv2' ? 'opencv-python' : mod}`, 'Clique em Verificar.'],
     conferir: async () => ((await existe(path.join(SITE_PY(), mod))) ? { ok: true, detalhe: path.join(SITE_PY(), mod) } : { ok: false, detalhe: `Não achei ${mod} em ${SITE_PY()}` }),
   };
 }

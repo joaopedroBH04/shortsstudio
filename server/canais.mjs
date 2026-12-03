@@ -3,7 +3,7 @@
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { RAIZ, novoId, rodar } from './util.mjs';
+import { CLAUDE_EXE, PY_STUDIO, PY_VOZ, RAIZ, novoId, rodar } from './util.mjs';
 
 const PASTA = path.join(RAIZ, 'brands');
 const ARQ_ATIVO = path.join(RAIZ, 'data', 'canal-ativo.json');
@@ -72,9 +72,9 @@ async function versao(cmd, args) {
 }
 const existe = async (p) => { try { await fs.access(p); return true; } catch { return false; } };
 export async function ambiente() {
-  const py = process.env.SHORTS_PY_KOKORO || 'F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe';
-  const pyStudio = path.join(RAIZ, 'py', '.venv', 'Scripts', 'python.exe');
-  const claude = process.env.SHORTS_CLAUDE || path.join(os.homedir(), '.local', 'bin', 'claude.exe');
+  const py = PY_VOZ;
+  const pyStudio = PY_STUDIO;
+  const claude = CLAUDE_EXE;
   const ytdlp = 'F:\\pure\\ShortsAnimados\\tts\\.venv-cb\\Scripts\\yt-dlp.exe';
   let livre = null;
   try { const st = await fs.statfs(RAIZ); livre = Math.round((st.bavail * st.bsize) / 1e9); } catch { /* sem statfs */ }

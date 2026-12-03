@@ -1,0 +1,10 @@
+Seu cartão de aproximação não tem bateria nenhuma.
+Então como ele paga só encostando?
+Dentro do plástico tem uma antena finíssima, dando voltas pelo cartão inteiro.
+Quando você aproxima, a maquininha cria um campo magnético invisível.
+Esse campo gera eletricidade na antena, e o chip acorda.
+Ou seja: quem liga o seu cartão é a maquininha.
+E o mais louco: o chip não tem transmissor.
+Ele liga e desliga a própria antena, muito rápido, e a maquininha lê essas piscadas no campo.
+Por isso precisa chegar perto: longe, a energia não alcança.
+Qual objeto eu abro no próximo vídeo? Comenta.

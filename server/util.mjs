@@ -1,6 +1,8 @@
 // Utilidades compartilhadas do servidor.
 import { spawn } from 'node:child_process';
 import { randomUUID } from 'node:crypto';
+import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -8,6 +10,28 @@ export const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 export const PASTA_PROJETOS = path.join(RAIZ, 'projetos');
 export const PASTA_DADOS = path.join(RAIZ, 'data');
 export const PASTA_WEB = path.join(RAIZ, 'web');
+
+// Caminhos que mudam de sistema para sistema. No Windows o venv guarda o Python em Scripts\python.exe;
+// no Linux e no Mac, em bin/python.
+export const WINDOWS = process.platform === 'win32';
+export const pythonDoVenv = (venv) => (WINDOWS ? path.join(venv, 'Scripts', 'python.exe') : path.join(venv, 'bin', 'python'));
+/** Caminho completo de um programa do PATH (ou null). */
+export function acharNoPath(nome) {
+  const exts = WINDOWS ? (process.env.PATHEXT || '.EXE;.CMD').split(';') : [''];
+  for (const dir of String(process.env.PATH || '').split(path.delimiter).filter(Boolean)) {
+    for (const ext of exts) { const c = path.join(dir, nome + ext); try { fs.accessSync(c, fs.constants.X_OK); return c; } catch { /* segue */ } }
+  }
+  return null;
+}
+/** Python do programa (Edge TTS, Piper, Whisper): py/.venv na raiz. */
+export const PY_STUDIO = process.env.SHORTS_PY || pythonDoVenv(path.join(RAIZ, 'py', '.venv'));
+/** Python da voz local (Kokoro, Whisper, rosto). No Windows do autor fica no ShortsAnimados; nos outros, é o do programa. */
+export const PY_VOZ = process.env.SHORTS_PY_KOKORO || (WINDOWS ? 'F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe' : PY_STUDIO);
+/** Claude Code: variável SHORTS_CLAUDE, ou o instalador oficial (~/.local/bin), ou o que estiver no PATH. */
+export const CLAUDE_EXE = process.env.SHORTS_CLAUDE || (() => {
+  const oficial = path.join(os.homedir(), '.local', 'bin', WINDOWS ? 'claude.exe' : 'claude');
+  try { fs.accessSync(oficial); return oficial; } catch { return acharNoPath('claude') || oficial; }
+})();
 
 export const novoId = (n = 8) => randomUUID().replace(/-/g, '').slice(0, n);
 

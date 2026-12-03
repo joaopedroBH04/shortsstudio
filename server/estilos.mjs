@@ -1,4 +1,5 @@
 // Estilos de vídeo e tipos de conteúdo: textos que viram pedidos para os modelos.
+import { PY_STUDIO, WINDOWS } from './util.mjs';
 
 export const TIPOS_CONTEUDO = [
   { id: 'historia', nome: 'História "Nesse mundo"', guia: 'Abra com a regra absurda do mundo na primeira frase ("Nesse mundo, ..."). Narrador em primeira pessoa com um problema por causa da regra. Virada emocional no fim, na última ou penúltima frase.', cta: "Comenta qual regra você queria no seu mundo." },
@@ -59,10 +60,10 @@ export function pedidoCenas({ frases, estilo, tema, fraseDeEstilo }) {
       `Para cada frase da narração abaixo, escreva um prompt de imagem em inglês para um gerador de imagem (formato vertical 9:16).`,
       `Estilo fixo de todas as imagens: ${e.prefixo}.`,
       tema ? `Tema geral: ${tema}` : '',
-      'Regras: descreva personagem principal sempre do mesmo jeito (idade, roupa, cabelo) para ele não mudar entre cenas; uma ação visível por imagem; sem texto escrito na imagem; sem marcas nem personagens de terceiros.',
+      'Regras: o protagonista das imagens é quem a narração acompanha. Se ela conta a história de uma pessoa, descreva essa pessoa sempre do mesmo jeito (idade, roupa, cabelo) para ela não mudar entre cenas. Se é uma explicação, curiosidade ou resumo sem uma pessoa no centro, o protagonista é o próprio assunto (o animal, o objeto, o lugar): mostre o assunto em toda cena e NÃO invente pessoa, criança ou narrador que não está no texto. Uma ação visível por imagem; sem texto escrito na imagem; sem marcas nem personagens de terceiros.',
       'Escolha também a palavra da frase que merece destaque na legenda.',
       'A primeira cena mostra o momento mais forte da história. Varie o enquadramento entre as cenas (plano aberto, médio, close, de cima, de baixo).',
-      'Formato da resposta: {"personagem":"descrição fixa em inglês (idade, época, rosto, cabelo, roupa)","cenas":[{"n":1,"prompt":"...","destaque":"palavra"}]}',
+      'Formato da resposta: {"personagem":"descrição fixa em inglês do protagonista (pessoa: idade, época, rosto, cabelo, roupa; assunto: aparência e cores)","cenas":[{"n":1,"prompt":"...","destaque":"palavra"}]}',
       'Frases:',
       ...frases.map((f, i) => `${i + 1}. ${f}`),
     ].filter(Boolean).join('\n'),
@@ -216,7 +217,8 @@ export function pedidoAgente({ estilo, projeto, frases, duracao, extra, instruca
     `- Um arquivo saida.mp4 NESTA pasta, ${projeto.largura}x${projeto.altura}, ${projeto.fps} fps, H.264 yuv420p, com exatamente ${duracao.toFixed(2)} s.`,
     '- SEM legenda e SEM áudio: a legenda, a narração e a música entram depois no editor do ShortsStudio.',
     '- Uma cena por frase, começando no "inicio" da frase em tempos.json. Câmera sempre em movimento.',
-    '- Deixe o terço inferior livre de elementos importantes (a legenda fica ali) e nada importante nos 12% da direita (botões do Shorts).',
+    '- Primeiro segundo: no Short, metade do público decide sair antes de 1,5 s. O quadro 0 já mostra ação (objeto caindo, quebrando, girando, se transformando, câmera avançando rápido) e a primeira mudança forte acontece antes de 0,8 s. Nada de objeto parado esperando a narração.',
+    '- Zona segura (1080x1920): o assunto principal e todo texto ou número importante ficam entre y=170 e y=1130 px. De y=1150 para baixo fica a legenda (centro por volta de 65% da altura) e a interface do app (@, descrição, botões): ali só fundo, chão ou o rodapé de objetos que já estão inteiros acima. Nada importante nos 12% da direita (botões curtir/comentar). Confira nos quadros de conferência que nenhum objeto desce para essa faixa durante os movimentos de câmera.',
     '- Nada de marcas, logotipos ou personagens de ficção de terceiros (desenhos, games, filmes). Fotos e documentos REAIS de acervo (domínio público, CC0, CC BY/BY-SA: Wikimedia Commons, Library of Congress, acervos de museu) são permitidos e devem ser usados quando o estilo ou a referência pedir fotos: anote fonte e licença de cada um em SOURCES.md. Sem foto de gente famosa viva com direito de imagem.',
     '- Antes de terminar, extraia 6 quadros de saida.mp4 com o ffmpeg para a pasta conferencia/ e olhe cada um; corrija o que estiver errado.',
     '- Ao final escreva relatorio.md (curto): o que foi feito, o que foi conferido e o que ficou fraco.',
@@ -234,12 +236,19 @@ export function pedidoAgente({ estilo, projeto, frases, duracao, extra, instruca
     '- Simule o que é pano, cabelo, água e partículas; faça por poses-chave o que é personagem.',
     'Revisão obrigatória antes de entregar: tire de 8 a 12 quadros de saida.mp4, mais concentrados nos momentos-chave (pousos, entradas, cortes), olhe um por um e corrija pé deslizando, entrada simultânea, plano sem foco e movimento linear.',
     '',
-    'Ambiente: Windows, Node 24, ffmpeg no PATH. Python: F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe (não há "python" no PATH). No PowerShell use npm.cmd e npx.cmd (os .ps1 estão bloqueados). Playwright global já instalado. Não peça confirmação: decida e siga.',
+    ambienteDoAgente(),
     extra ? `\nPedido do usuário para este vídeo: ${extra}` : '',
     '',
     `Frases (${frases.length}):`,
     ...frases.map((f, i) => `${i + 1}. [${f.inicio.toFixed(2)}–${f.fim.toFixed(2)}] ${f.texto}`),
   ].join('\n');
+}
+
+// Linha "Ambiente" do pedido: diz ao agente em que sistema ele está, para ele não tentar npm.cmd no Linux nem caminhos F:\ no Mac.
+function ambienteDoAgente() {
+  if (WINDOWS) return 'Ambiente: Windows, Node 24, ffmpeg no PATH. Python: F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe (não há "python" no PATH). No PowerShell use npm.cmd e npx.cmd (os .ps1 estão bloqueados). Playwright global já instalado. Não peça confirmação: decida e siga.';
+  const sistema = process.platform === 'darwin' ? 'macOS' : 'Linux';
+  return `Ambiente: ${sistema}, Node ${process.version}, ffmpeg no PATH, shell bash. Python: ${PY_STUDIO}. Use npm e npx (onde este pedido disser npm.cmd ou npx.cmd, use npm e npx). Playwright global já instalado: se require('playwright') não achar o pacote, rode o script com NODE_PATH igual à saída de "npm root -g". Não peça confirmação: decida e siga.`;
 }
 
 // Folha de personagem: a mesma pessoa de vários ângulos e com várias expressões, para servir de referência.

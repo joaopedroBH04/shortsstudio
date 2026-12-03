@@ -9,12 +9,12 @@ import fs from 'node:fs';
 import fsp from 'node:fs/promises';
 import path from 'node:path';
 import * as projetos from './projetos.mjs';
-import { PASTA_DADOS, RAIZ, nomeSeguro, novoId, rodar, sondar } from './util.mjs';
+import { PASTA_DADOS, PY_VOZ, RAIZ, nomeSeguro, novoId, rodar, sondar } from './util.mjs';
 
 const PASTA_FONTES = path.join(PASTA_DADOS, 'fontes');
 const ARQ_LOTES = path.join(PASTA_DADOS, 'cortes.json');
 const ID_FONTE = /^[a-z0-9]{6,16}$/;
-const PY_ROSTO = process.env.SHORTS_PY_ROSTO || process.env.SHORTS_PY_KOKORO || 'F:\\pure\\ShortsAnimados\\tts\\.venv\\Scripts\\python.exe';
+const PY_ROSTO = process.env.SHORTS_PY_ROSTO || PY_VOZ;
 const YTDLP = process.env.SHORTS_YTDLP || 'F:\\pure\\ShortsAnimados\\tts\\.venv-cb\\Scripts\\yt-dlp.exe';
 const ROSTO_PY = path.join(RAIZ, 'server', 'py', 'rosto.py');
 
@@ -435,7 +435,7 @@ async function montarCorte({ corte, fonte, palavras, mantidos, trilhaRosto, lote
     const total = t;
     const ws = palavrasRemapeadas(palavras, pedacos, corte.inicio, corte.fim).filter((w) => w.s < total);
     for (const w of ws) w.e = Math.min(w.e, arred(total));
-    trilhaDo(p, 'legenda').clipes.push(clipeLegenda(ws, total, legenda, W, legenda === 'uma' ? 0 : Math.round(0.24 * H)));
+    trilhaDo(p, 'legenda').clipes.push(clipeLegenda(ws, total, legenda, W, legenda === 'uma' ? 0 : Math.round(0.15 * H))); // mesma altura de ALTURA_LEGENDA em web/montar.js
     if (gancho && corte.gancho) {
       trilhaDo(p, 'texto').clipes.push({
         id: novoClipId(), tipo: 'texto', inicio: 0, duracao: arred(Math.min(2.5, total)), x: 0, y: Math.round(-0.3 * H), escala: 1, rot: 0, opacidade: 1,

@@ -5,7 +5,7 @@ brands/
 assets/
 
 # Ambientes e ferramentas instaladas (o app ajuda a instalar)
-py/
+/py/
 ferramentas/
 node_modules/
 
@@ -17,3 +17,5 @@ server/curtas-ajustes.bak*.json
 Thumbs.db
 docs/tutorial-claquinho/node_modules/
 docs/tutorial-claquinho/out/
+__pycache__/
+*.pyc

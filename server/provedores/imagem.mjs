@@ -27,9 +27,11 @@ async function pollinations({ modelo, prompt, largura, altura, cfg }) {
     const r = await buscar(url, { nome: 'Pollinations', timeout: 180000, headers: { Accept: 'image/*, application/json' } });
     if (r.ok) return Buffer.from(await r.arrayBuffer());
     const corpo = await r.text();
-    // 402/429 = fora do intervalo gratuito (1 imagem a cada 45 s): espera o tempo indicado e tenta de novo.
-    if ((r.status === 402 || r.status === 429) && tentativa < 3) {
-      const espera = Math.min(Math.max(Number(r.headers.get('retry-after')) || 46, 5), 120);
+    // 402/429 = fora do intervalo gratuito (1 imagem a cada 45 s); 5xx = a API clássica está cheia
+    // ("Retry after 10s"). Nos dois casos espera o tempo indicado e tenta de novo.
+    const cheio = r.status >= 500;
+    if ((r.status === 402 || r.status === 429 || cheio) && tentativa < (cheio ? 5 : 3)) {
+      const espera = Math.min(Math.max(Number(r.headers.get('retry-after')) || (cheio ? 15 : 46), 5), 120);
       await dormir(espera * 1000 + 1000);
       continue;
     }
